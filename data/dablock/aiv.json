@@ -2,7 +2,7 @@
   "dataset_name": "AI Visibility Index — Crypto & Web3",
   "niche": "crypto",
   "niche_title": "Crypto & Web3",
-  "measured_at": "2026-11-16",
+  "measured_at": "2026-11-23",
   "method": "sonar",
   "engines": [
     "openai",
@@ -41,7 +41,22 @@
       "quadrant": "Visibility gap",
       "is_client": false,
       "rank": 1,
-      "delta": -3.1,
+      "delta": 0.0,
+      "rank_delta": 0
+    },
+    {
+      "brand": "Kraken",
+      "domain": "kraken.com",
+      "visibility_score": 25.0,
+      "per_engine": {
+        "openai": 37.5,
+        "perplexity": 12.5
+      },
+      "commercial_intent": 84,
+      "quadrant": "Visibility gap",
+      "is_client": false,
+      "rank": 2,
+      "delta": 6.3,
       "rank_delta": 1
     },
     {
@@ -55,99 +70,69 @@
       "commercial_intent": 82,
       "quadrant": "Visibility gap",
       "is_client": false,
-      "rank": 2,
-      "delta": -6.2,
-      "rank_delta": 1
-    },
-    {
-      "brand": "Kraken",
-      "domain": "kraken.com",
-      "visibility_score": 18.7,
-      "per_engine": {
-        "openai": 31.2,
-        "perplexity": 6.2
-      },
-      "commercial_intent": 84,
-      "quadrant": "Visibility gap",
-      "is_client": false,
       "rank": 3,
-      "delta": -12.6,
-      "rank_delta": -2
+      "delta": 0.0,
+      "rank_delta": -1
     },
     {
       "brand": "Arbitrum",
       "domain": "arbitrum.io",
-      "visibility_score": 15.7,
+      "visibility_score": 18.8,
       "per_engine": {
-        "openai": 18.8,
+        "openai": 25.0,
         "perplexity": 12.5
       },
       "commercial_intent": 48,
       "quadrant": "Low performance",
       "is_client": false,
       "rank": 4,
-      "delta": -3.1,
-      "rank_delta": 1
+      "delta": 3.1,
+      "rank_delta": 0
     },
     {
       "brand": "CoinGecko",
       "domain": "coingecko.com",
-      "visibility_score": 15.7,
+      "visibility_score": 18.8,
       "per_engine": {
-        "openai": 18.8,
+        "openai": 25.0,
         "perplexity": 12.5
       },
       "commercial_intent": 52,
       "quadrant": "Low performance",
       "is_client": false,
       "rank": 5,
-      "delta": 0.0,
-      "rank_delta": 2
-    },
-    {
-      "brand": "CoinMarketCap",
-      "domain": "coinmarketcap.com",
-      "visibility_score": 15.7,
-      "per_engine": {
-        "openai": 18.8,
-        "perplexity": 12.5
-      },
-      "commercial_intent": 52,
-      "quadrant": "Low performance",
-      "is_client": false,
-      "rank": 6,
-      "delta": 3.2,
-      "rank_delta": 4
+      "delta": 3.1,
+      "rank_delta": 0
     },
     {
       "brand": "Binance",
       "domain": "binance.com",
-      "visibility_score": 15.6,
+      "visibility_score": 18.7,
       "per_engine": {
-        "openai": 25.0,
+        "openai": 31.2,
         "perplexity": 6.2
       },
       "commercial_intent": 86,
       "quadrant": "Visibility gap",
       "is_client": false,
-      "rank": 7,
-      "delta": -3.1,
-      "rank_delta": -1
+      "rank": 6,
+      "delta": 3.1,
+      "rank_delta": 1
     },
     {
-      "brand": "MetaMask",
-      "domain": "metamask.io",
-      "visibility_score": 12.5,
+      "brand": "Polygon",
+      "domain": "polygon.technology",
+      "visibility_score": 15.6,
       "per_engine": {
-        "openai": 18.8,
+        "openai": 25.0,
         "perplexity": 6.2
       },
-      "commercial_intent": 62,
+      "commercial_intent": 50,
       "quadrant": "Low performance",
       "is_client": false,
-      "rank": 8,
+      "rank": 7,
       "delta": 3.1,
-      "rank_delta": 5
+      "rank_delta": 3
     },
     {
       "brand": "Trezor",
@@ -160,24 +145,39 @@
       "commercial_intent": 78,
       "quadrant": "Visibility gap",
       "is_client": false,
-      "rank": 9,
-      "delta": -6.3,
-      "rank_delta": -5
+      "rank": 8,
+      "delta": 0.0,
+      "rank_delta": 1
     },
     {
-      "brand": "Polygon",
-      "domain": "polygon.technology",
+      "brand": "CoinMarketCap",
+      "domain": "coinmarketcap.com",
       "visibility_score": 12.5,
       "per_engine": {
         "openai": 18.8,
         "perplexity": 6.2
       },
-      "commercial_intent": 50,
+      "commercial_intent": 52,
       "quadrant": "Low performance",
       "is_client": false,
+      "rank": 9,
+      "delta": -3.2,
+      "rank_delta": -3
+    },
+    {
+      "brand": "Koinly",
+      "domain": "koinly.io",
+      "visibility_score": 12.5,
+      "per_engine": {
+        "openai": 12.5,
+        "perplexity": 12.5
+      },
+      "commercial_intent": 86,
+      "quadrant": "Visibility gap",
+      "is_client": false,
       "rank": 10,
-      "delta": 0.0,
-      "rank_delta": -1
+      "delta": 3.2,
+      "rank_delta": 3
     },
     {
       "brand": "CoinTracker",
@@ -192,37 +192,52 @@
       "is_client": false,
       "rank": 11,
       "delta": 0.0,
-      "rank_delta": 1
+      "rank_delta": 0
     },
     {
-      "brand": "Aave",
-      "domain": "aave.com",
-      "visibility_score": 9.3,
+      "brand": "MetaMask",
+      "domain": "metamask.io",
+      "visibility_score": 9.4,
       "per_engine": {
-        "openai": 12.5,
-        "perplexity": 6.2
+        "openai": 18.8,
+        "perplexity": 0.0
       },
-      "commercial_intent": 58,
+      "commercial_intent": 62,
       "quadrant": "Low performance",
       "is_client": false,
       "rank": 12,
-      "delta": 3.1,
-      "rank_delta": 3
+      "delta": -3.1,
+      "rank_delta": -4
     },
     {
-      "brand": "Koinly",
-      "domain": "koinly.io",
+      "brand": "Uniswap",
+      "domain": "uniswap.org",
       "visibility_score": 9.3,
       "per_engine": {
         "openai": 12.5,
         "perplexity": 6.2
       },
-      "commercial_intent": 86,
-      "quadrant": "Visibility gap",
+      "commercial_intent": 60,
+      "quadrant": "Low performance",
       "is_client": false,
       "rank": 13,
-      "delta": -3.2,
-      "rank_delta": -2
+      "delta": 3.1,
+      "rank_delta": 2
+    },
+    {
+      "brand": "DefiLlama",
+      "domain": "defillama.com",
+      "visibility_score": 9.3,
+      "per_engine": {
+        "openai": 12.5,
+        "perplexity": 6.2
+      },
+      "commercial_intent": 40,
+      "quadrant": "Low performance",
+      "is_client": false,
+      "rank": 14,
+      "delta": 3.1,
+      "rank_delta": 3
     },
     {
       "brand": "Phantom",
@@ -235,24 +250,24 @@
       "commercial_intent": 58,
       "quadrant": "Low performance",
       "is_client": false,
-      "rank": 14,
-      "delta": -6.3,
-      "rank_delta": -6
+      "rank": 15,
+      "delta": 0.0,
+      "rank_delta": -1
     },
     {
-      "brand": "Uniswap",
-      "domain": "uniswap.org",
+      "brand": "Aave",
+      "domain": "aave.com",
       "visibility_score": 6.2,
       "per_engine": {
         "openai": 6.2,
         "perplexity": 6.2
       },
-      "commercial_intent": 60,
+      "commercial_intent": 58,
       "quadrant": "Low performance",
       "is_client": false,
-      "rank": 15,
+      "rank": 16,
       "delta": -3.1,
-      "rank_delta": -1
+      "rank_delta": -4
     },
     {
       "brand": "OpenSea",
@@ -265,24 +280,9 @@
       "commercial_intent": 57,
       "quadrant": "Low performance",
       "is_client": false,
-      "rank": 16,
-      "delta": 0.0,
-      "rank_delta": 1
-    },
-    {
-      "brand": "DefiLlama",
-      "domain": "defillama.com",
-      "visibility_score": 6.2,
-      "per_engine": {
-        "openai": 12.5,
-        "perplexity": 0.0
-      },
-      "commercial_intent": 40,
-      "quadrant": "Low performance",
-      "is_client": false,
       "rank": 17,
       "delta": 0.0,
-      "rank_delta": 1
+      "rank_delta": -1
     },
     {
       "brand": "Chainalysis",
@@ -296,8 +296,8 @@
       "quadrant": "Visibility gap",
       "is_client": false,
       "rank": 18,
-      "delta": 3.1,
-      "rank_delta": 3
+      "delta": 0.0,
+      "rank_delta": 0
     },
     {
       "brand": "OpenZeppelin",
@@ -326,8 +326,8 @@
       "quadrant": "Low performance",
       "is_client": false,
       "rank": 20,
-      "delta": -3.1,
-      "rank_delta": -4
+      "delta": 0.0,
+      "rank_delta": 0
     },
     {
       "brand": "Etherscan",
@@ -342,22 +342,7 @@
       "is_client": false,
       "rank": 21,
       "delta": 0.0,
-      "rank_delta": -1
-    },
-    {
-      "brand": "CertiK",
-      "domain": "certik.com",
-      "visibility_score": 3.1,
-      "per_engine": {
-        "openai": 6.2,
-        "perplexity": 0.0
-      },
-      "commercial_intent": 80,
-      "quadrant": "Visibility gap",
-      "is_client": false,
-      "rank": 22,
-      "delta": 3.1,
-      "rank_delta": 2
+      "rank_delta": 0
     },
     {
       "brand": "Dune Analytics",
@@ -370,9 +355,24 @@
       "commercial_intent": 62,
       "quadrant": "Low performance",
       "is_client": false,
-      "rank": 23,
+      "rank": 22,
       "delta": 0.0,
-      "rank_delta": 0
+      "rank_delta": 1
+    },
+    {
+      "brand": "CertiK",
+      "domain": "certik.com",
+      "visibility_score": 0.0,
+      "per_engine": {
+        "openai": 0.0,
+        "perplexity": 0.0
+      },
+      "commercial_intent": 80,
+      "quadrant": "Visibility gap",
+      "is_client": false,
+      "rank": 23,
+      "delta": -3.1,
+      "rank_delta": -1
     },
     {
       "brand": "MoonPay",
@@ -386,9 +386,9 @@
       "quadrant": "Visibility gap",
       "is_client": false,
       "rank": 24,
-      "delta": -3.1,
-      "rank_delta": -2
+      "delta": 0.0,
+      "rank_delta": 0
     }
   ],
-  "previous_measured_at": "2026-11-09"
+  "previous_measured_at": "2026-11-16"
 }

@@ -1,6 +1,6 @@
 {
   "source": "DABLOCK rankings, dablock.ai",
-  "measured_at": "2026-11-16",
+  "measured_at": "2026-11-23",
   "engines": [
     "openai",
     "perplexity"
@@ -26,6 +26,39 @@
         },
         {
           "rank": 2,
+          "brand": "Kraken",
+          "value": "25.0%",
+          "visibility_score": 25.0,
+          "per_engine": {
+            "openai": 37.5,
+            "perplexity": 12.5
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
+          "rank": 3,
+          "brand": "Arbitrum",
+          "value": "18.8%",
+          "visibility_score": 18.8,
+          "per_engine": {
+            "openai": 25.0,
+            "perplexity": 12.5
+          },
+          "quadrant": "Low performance"
+        },
+        {
+          "rank": 4,
+          "brand": "CoinGecko",
+          "value": "18.8%",
+          "visibility_score": 18.8,
+          "per_engine": {
+            "openai": 25.0,
+            "perplexity": 12.5
+          },
+          "quadrant": "Low performance"
+        },
+        {
+          "rank": 5,
           "brand": "Ledger",
           "value": "18.8%",
           "visibility_score": 18.8,
@@ -36,8 +69,8 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 3,
-          "brand": "Kraken",
+          "rank": 6,
+          "brand": "Binance",
           "value": "18.7%",
           "visibility_score": 18.7,
           "per_engine": {
@@ -47,51 +80,29 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 4,
-          "brand": "Arbitrum",
-          "value": "15.7%",
-          "visibility_score": 15.7,
-          "per_engine": {
-            "openai": 18.8,
-            "perplexity": 12.5
-          },
-          "quadrant": "Low performance"
-        },
-        {
-          "rank": 5,
-          "brand": "CoinGecko",
-          "value": "15.7%",
-          "visibility_score": 15.7,
-          "per_engine": {
-            "openai": 18.8,
-            "perplexity": 12.5
-          },
-          "quadrant": "Low performance"
-        },
-        {
-          "rank": 6,
-          "brand": "CoinMarketCap",
-          "value": "15.7%",
-          "visibility_score": 15.7,
-          "per_engine": {
-            "openai": 18.8,
-            "perplexity": 12.5
-          },
-          "quadrant": "Low performance"
-        },
-        {
           "rank": 7,
-          "brand": "Binance",
+          "brand": "Polygon",
           "value": "15.6%",
           "visibility_score": 15.6,
           "per_engine": {
             "openai": 25.0,
             "perplexity": 6.2
           },
-          "quadrant": "Visibility gap"
+          "quadrant": "Low performance"
         },
         {
           "rank": 8,
+          "brand": "CoinMarketCap",
+          "value": "12.5%",
+          "visibility_score": 12.5,
+          "per_engine": {
+            "openai": 18.8,
+            "perplexity": 6.2
+          },
+          "quadrant": "Low performance"
+        },
+        {
+          "rank": 9,
           "brand": "CoinTracker",
           "value": "12.5%",
           "visibility_score": 12.5,
@@ -102,26 +113,15 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 9,
-          "brand": "MetaMask",
-          "value": "12.5%",
-          "visibility_score": 12.5,
-          "per_engine": {
-            "openai": 18.8,
-            "perplexity": 6.2
-          },
-          "quadrant": "Low performance"
-        },
-        {
           "rank": 10,
-          "brand": "Polygon",
+          "brand": "Koinly",
           "value": "12.5%",
           "visibility_score": 12.5,
           "per_engine": {
-            "openai": 18.8,
-            "perplexity": 6.2
+            "openai": 12.5,
+            "perplexity": 12.5
           },
-          "quadrant": "Low performance"
+          "quadrant": "Visibility gap"
         },
         {
           "rank": 11,
@@ -136,7 +136,18 @@
         },
         {
           "rank": 12,
-          "brand": "Aave",
+          "brand": "MetaMask",
+          "value": "9.4%",
+          "visibility_score": 9.4,
+          "per_engine": {
+            "openai": 18.8,
+            "perplexity": 0.0
+          },
+          "quadrant": "Low performance"
+        },
+        {
+          "rank": 13,
+          "brand": "DefiLlama",
           "value": "9.3%",
           "visibility_score": 9.3,
           "per_engine": {
@@ -146,18 +157,29 @@
           "quadrant": "Low performance"
         },
         {
-          "rank": 13,
-          "brand": "Koinly",
+          "rank": 14,
+          "brand": "Uniswap",
           "value": "9.3%",
           "visibility_score": 9.3,
           "per_engine": {
             "openai": 12.5,
             "perplexity": 6.2
           },
-          "quadrant": "Visibility gap"
+          "quadrant": "Low performance"
         },
         {
-          "rank": 14,
+          "rank": 15,
+          "brand": "Aave",
+          "value": "6.2%",
+          "visibility_score": 6.2,
+          "per_engine": {
+            "openai": 6.2,
+            "perplexity": 6.2
+          },
+          "quadrant": "Low performance"
+        },
+        {
+          "rank": 16,
           "brand": "Chainalysis",
           "value": "6.2%",
           "visibility_score": 6.2,
@@ -168,18 +190,7 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 15,
-          "brand": "DefiLlama",
-          "value": "6.2%",
-          "visibility_score": 6.2,
-          "per_engine": {
-            "openai": 12.5,
-            "perplexity": 0.0
-          },
-          "quadrant": "Low performance"
-        },
-        {
-          "rank": 16,
+          "rank": 17,
           "brand": "OpenSea",
           "value": "6.2%",
           "visibility_score": 6.2,
@@ -190,7 +201,7 @@
           "quadrant": "Low performance"
         },
         {
-          "rank": 17,
+          "rank": 18,
           "brand": "OpenZeppelin",
           "value": "6.2%",
           "visibility_score": 6.2,
@@ -201,7 +212,7 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 18,
+          "rank": 19,
           "brand": "Phantom",
           "value": "6.2%",
           "visibility_score": 6.2,
@@ -212,26 +223,15 @@
           "quadrant": "Low performance"
         },
         {
-          "rank": 19,
-          "brand": "Uniswap",
-          "value": "6.2%",
-          "visibility_score": 6.2,
-          "per_engine": {
-            "openai": 6.2,
-            "perplexity": 6.2
-          },
-          "quadrant": "Low performance"
-        },
-        {
           "rank": 20,
-          "brand": "CertiK",
+          "brand": "Etherscan",
           "value": "3.1%",
           "visibility_score": 3.1,
           "per_engine": {
             "openai": 6.2,
             "perplexity": 0.0
           },
-          "quadrant": "Visibility gap"
+          "quadrant": "Low performance"
         }
       ]
     },
@@ -254,33 +254,33 @@
         {
           "rank": 2,
           "brand": "CertiK",
-          "value": "77",
-          "visibility_score": 3.1,
+          "value": "80",
+          "visibility_score": 0.0,
           "per_engine": {
-            "openai": 6.2,
+            "openai": 0.0,
             "perplexity": 0.0
           },
           "quadrant": "Visibility gap"
         },
         {
           "rank": 3,
-          "brand": "Koinly",
-          "value": "77",
-          "visibility_score": 9.3,
-          "per_engine": {
-            "openai": 12.5,
-            "perplexity": 6.2
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 4,
           "brand": "MoonPay",
           "value": "74",
           "visibility_score": 0.0,
           "per_engine": {
             "openai": 0.0,
             "perplexity": 0.0
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
+          "rank": 4,
+          "brand": "Koinly",
+          "value": "74",
+          "visibility_score": 12.5,
+          "per_engine": {
+            "openai": 12.5,
+            "perplexity": 12.5
           },
           "quadrant": "Visibility gap"
         },
@@ -297,22 +297,22 @@
         },
         {
           "rank": 6,
-          "brand": "Binance",
+          "brand": "OpenZeppelin",
           "value": "70",
-          "visibility_score": 15.6,
+          "visibility_score": 6.2,
           "per_engine": {
-            "openai": 25.0,
+            "openai": 6.2,
             "perplexity": 6.2
           },
           "quadrant": "Visibility gap"
         },
         {
           "rank": 7,
-          "brand": "OpenZeppelin",
-          "value": "70",
-          "visibility_score": 6.2,
+          "brand": "Binance",
+          "value": "67",
+          "visibility_score": 18.7,
           "per_engine": {
-            "openai": 6.2,
+            "openai": 31.2,
             "perplexity": 6.2
           },
           "quadrant": "Visibility gap"
@@ -330,17 +330,6 @@
         },
         {
           "rank": 9,
-          "brand": "Kraken",
-          "value": "65",
-          "visibility_score": 18.7,
-          "per_engine": {
-            "openai": 31.2,
-            "perplexity": 6.2
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 10,
           "brand": "Ledger",
           "value": "63",
           "visibility_score": 18.8,
@@ -351,7 +340,7 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "brand": "Dune Analytics",
           "value": "62",
           "visibility_score": 0.0,
@@ -362,7 +351,7 @@
           "quadrant": "Low performance"
         },
         {
-          "rank": 12,
+          "rank": 11,
           "brand": "Coinbase",
           "value": "60",
           "visibility_score": 28.1,
@@ -373,13 +362,24 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 13,
-          "brand": "Uniswap",
-          "value": "54",
-          "visibility_score": 6.2,
+          "rank": 12,
+          "brand": "Kraken",
+          "value": "59",
+          "visibility_score": 25.0,
           "per_engine": {
-            "openai": 6.2,
-            "perplexity": 6.2
+            "openai": 37.5,
+            "perplexity": 12.5
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
+          "rank": 13,
+          "brand": "MetaMask",
+          "value": "53",
+          "visibility_score": 9.4,
+          "per_engine": {
+            "openai": 18.8,
+            "perplexity": 0.0
           },
           "quadrant": "Low performance"
         },
@@ -396,7 +396,7 @@
         },
         {
           "rank": 15,
-          "brand": "Phantom",
+          "brand": "Aave",
           "value": "52",
           "visibility_score": 6.2,
           "per_engine": {
@@ -407,6 +407,17 @@
         },
         {
           "rank": 16,
+          "brand": "Phantom",
+          "value": "52",
+          "visibility_score": 6.2,
+          "per_engine": {
+            "openai": 6.2,
+            "perplexity": 6.2
+          },
+          "quadrant": "Low performance"
+        },
+        {
+          "rank": 17,
           "brand": "OpenSea",
           "value": "51",
           "visibility_score": 6.2,
@@ -417,20 +428,9 @@
           "quadrant": "Low performance"
         },
         {
-          "rank": 17,
-          "brand": "MetaMask",
-          "value": "50",
-          "visibility_score": 12.5,
-          "per_engine": {
-            "openai": 18.8,
-            "perplexity": 6.2
-          },
-          "quadrant": "Low performance"
-        },
-        {
           "rank": 18,
-          "brand": "Aave",
-          "value": "49",
+          "brand": "Uniswap",
+          "value": "51",
           "visibility_score": 9.3,
           "per_engine": {
             "openai": 12.5,
@@ -440,8 +440,8 @@
         },
         {
           "rank": 19,
-          "brand": "Polygon",
-          "value": "38",
+          "brand": "CoinMarketCap",
+          "value": "40",
           "visibility_score": 12.5,
           "per_engine": {
             "openai": 18.8,
@@ -451,12 +451,12 @@
         },
         {
           "rank": 20,
-          "brand": "CoinGecko",
-          "value": "36",
-          "visibility_score": 15.7,
+          "brand": "Etherscan",
+          "value": "35",
+          "visibility_score": 3.1,
           "per_engine": {
-            "openai": 18.8,
-            "perplexity": 12.5
+            "openai": 6.2,
+            "perplexity": 0.0
           },
           "quadrant": "Low performance"
         }
@@ -470,29 +470,29 @@
         {
           "rank": 1,
           "brand": "Kraken",
-          "value": "-12.6",
-          "visibility_score": 18.7,
+          "value": "+6.3",
+          "visibility_score": 25.0,
           "per_engine": {
-            "openai": 31.2,
-            "perplexity": 6.2
+            "openai": 37.5,
+            "perplexity": 12.5
           },
           "quadrant": "Visibility gap"
         },
         {
           "rank": 2,
-          "brand": "Phantom",
-          "value": "-6.3",
-          "visibility_score": 6.2,
+          "brand": "CoinMarketCap",
+          "value": "-3.2",
+          "visibility_score": 12.5,
           "per_engine": {
-            "openai": 6.2,
+            "openai": 18.8,
             "perplexity": 6.2
           },
           "quadrant": "Low performance"
         },
         {
           "rank": 3,
-          "brand": "Trezor",
-          "value": "-6.3",
+          "brand": "Koinly",
+          "value": "+3.2",
           "visibility_score": 12.5,
           "per_engine": {
             "openai": 12.5,
@@ -502,128 +502,40 @@
         },
         {
           "rank": 4,
-          "brand": "Ledger",
-          "value": "-6.2",
-          "visibility_score": 18.8,
+          "brand": "Aave",
+          "value": "-3.1",
+          "visibility_score": 6.2,
           "per_engine": {
-            "openai": 18.8,
-            "perplexity": 18.8
+            "openai": 6.2,
+            "perplexity": 6.2
           },
-          "quadrant": "Visibility gap"
+          "quadrant": "Low performance"
         },
         {
           "rank": 5,
-          "brand": "CoinMarketCap",
-          "value": "+3.2",
-          "visibility_score": 15.7,
+          "brand": "Arbitrum",
+          "value": "+3.1",
+          "visibility_score": 18.8,
           "per_engine": {
-            "openai": 18.8,
+            "openai": 25.0,
             "perplexity": 12.5
           },
           "quadrant": "Low performance"
         },
         {
           "rank": 6,
-          "brand": "Koinly",
-          "value": "-3.2",
-          "visibility_score": 9.3,
+          "brand": "Binance",
+          "value": "+3.1",
+          "visibility_score": 18.7,
           "per_engine": {
-            "openai": 12.5,
+            "openai": 31.2,
             "perplexity": 6.2
           },
           "quadrant": "Visibility gap"
         },
         {
           "rank": 7,
-          "brand": "Aave",
-          "value": "+3.1",
-          "visibility_score": 9.3,
-          "per_engine": {
-            "openai": 12.5,
-            "perplexity": 6.2
-          },
-          "quadrant": "Low performance"
-        },
-        {
-          "rank": 8,
-          "brand": "Arbitrum",
-          "value": "-3.1",
-          "visibility_score": 15.7,
-          "per_engine": {
-            "openai": 18.8,
-            "perplexity": 12.5
-          },
-          "quadrant": "Low performance"
-        },
-        {
-          "rank": 9,
-          "brand": "Binance",
-          "value": "-3.1",
-          "visibility_score": 15.6,
-          "per_engine": {
-            "openai": 25.0,
-            "perplexity": 6.2
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 10,
           "brand": "CertiK",
-          "value": "+3.1",
-          "visibility_score": 3.1,
-          "per_engine": {
-            "openai": 6.2,
-            "perplexity": 0.0
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 11,
-          "brand": "Chainalysis",
-          "value": "+3.1",
-          "visibility_score": 6.2,
-          "per_engine": {
-            "openai": 6.2,
-            "perplexity": 6.2
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 12,
-          "brand": "Coinbase",
-          "value": "-3.1",
-          "visibility_score": 28.1,
-          "per_engine": {
-            "openai": 43.8,
-            "perplexity": 12.5
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 13,
-          "brand": "Lido",
-          "value": "-3.1",
-          "visibility_score": 3.1,
-          "per_engine": {
-            "openai": 6.2,
-            "perplexity": 0.0
-          },
-          "quadrant": "Low performance"
-        },
-        {
-          "rank": 14,
-          "brand": "MetaMask",
-          "value": "+3.1",
-          "visibility_score": 12.5,
-          "per_engine": {
-            "openai": 18.8,
-            "perplexity": 6.2
-          },
-          "quadrant": "Low performance"
-        },
-        {
-          "rank": 15,
-          "brand": "MoonPay",
           "value": "-3.1",
           "visibility_score": 0.0,
           "per_engine": {
@@ -633,29 +545,73 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 16,
-          "brand": "Uniswap",
-          "value": "-3.1",
-          "visibility_score": 6.2,
-          "per_engine": {
-            "openai": 6.2,
-            "perplexity": 6.2
-          },
-          "quadrant": "Low performance"
-        },
-        {
-          "rank": 17,
+          "rank": 8,
           "brand": "CoinGecko",
-          "value": "+0.0",
-          "visibility_score": 15.7,
+          "value": "+3.1",
+          "visibility_score": 18.8,
           "per_engine": {
-            "openai": 18.8,
+            "openai": 25.0,
             "perplexity": 12.5
           },
           "quadrant": "Low performance"
         },
         {
-          "rank": 18,
+          "rank": 9,
+          "brand": "DefiLlama",
+          "value": "+3.1",
+          "visibility_score": 9.3,
+          "per_engine": {
+            "openai": 12.5,
+            "perplexity": 6.2
+          },
+          "quadrant": "Low performance"
+        },
+        {
+          "rank": 10,
+          "brand": "MetaMask",
+          "value": "-3.1",
+          "visibility_score": 9.4,
+          "per_engine": {
+            "openai": 18.8,
+            "perplexity": 0.0
+          },
+          "quadrant": "Low performance"
+        },
+        {
+          "rank": 11,
+          "brand": "Polygon",
+          "value": "+3.1",
+          "visibility_score": 15.6,
+          "per_engine": {
+            "openai": 25.0,
+            "perplexity": 6.2
+          },
+          "quadrant": "Low performance"
+        },
+        {
+          "rank": 12,
+          "brand": "Uniswap",
+          "value": "+3.1",
+          "visibility_score": 9.3,
+          "per_engine": {
+            "openai": 12.5,
+            "perplexity": 6.2
+          },
+          "quadrant": "Low performance"
+        },
+        {
+          "rank": 13,
+          "brand": "Chainalysis",
+          "value": "+0.0",
+          "visibility_score": 6.2,
+          "per_engine": {
+            "openai": 6.2,
+            "perplexity": 6.2
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
+          "rank": 14,
           "brand": "CoinTracker",
           "value": "+0.0",
           "visibility_score": 12.5,
@@ -666,18 +622,18 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 19,
-          "brand": "DefiLlama",
+          "rank": 15,
+          "brand": "Coinbase",
           "value": "+0.0",
-          "visibility_score": 6.2,
+          "visibility_score": 28.1,
           "per_engine": {
-            "openai": 12.5,
-            "perplexity": 0.0
+            "openai": 43.8,
+            "perplexity": 12.5
           },
-          "quadrant": "Low performance"
+          "quadrant": "Visibility gap"
         },
         {
-          "rank": 20,
+          "rank": 16,
           "brand": "Dune Analytics",
           "value": "+0.0",
           "visibility_score": 0.0,
@@ -686,6 +642,50 @@
             "perplexity": 0.0
           },
           "quadrant": "Low performance"
+        },
+        {
+          "rank": 17,
+          "brand": "Etherscan",
+          "value": "+0.0",
+          "visibility_score": 3.1,
+          "per_engine": {
+            "openai": 6.2,
+            "perplexity": 0.0
+          },
+          "quadrant": "Low performance"
+        },
+        {
+          "rank": 18,
+          "brand": "Ledger",
+          "value": "+0.0",
+          "visibility_score": 18.8,
+          "per_engine": {
+            "openai": 18.8,
+            "perplexity": 18.8
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
+          "rank": 19,
+          "brand": "Lido",
+          "value": "+0.0",
+          "visibility_score": 3.1,
+          "per_engine": {
+            "openai": 6.2,
+            "perplexity": 0.0
+          },
+          "quadrant": "Low performance"
+        },
+        {
+          "rank": 20,
+          "brand": "MoonPay",
+          "value": "+0.0",
+          "visibility_score": 0.0,
+          "per_engine": {
+            "openai": 0.0,
+            "perplexity": 0.0
+          },
+          "quadrant": "Visibility gap"
         }
       ]
     }
