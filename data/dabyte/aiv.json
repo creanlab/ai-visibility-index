@@ -2,7 +2,7 @@
   "dataset_name": "AI Visibility Index — SaaS & AI Tools",
   "niche": "saas",
   "niche_title": "SaaS & AI Tools",
-  "measured_at": "2026-11-23",
+  "measured_at": "2026-11-30",
   "method": "sonar",
   "engines": [
     "openai",
@@ -30,48 +30,48 @@
   "methodology": "AI Visibility Index measures how often each brand is cited in AI-assistant answers across a fixed panel of 16 category prompts, on 2 engines (openai, perplexity). Visibility score = share of panel prompts where the brand is mentioned, averaged across engines (engine-weighted). Re-measured weekly. Paid placements never affect scores (editorial firewall).",
   "entries": [
     {
-      "brand": "Notion",
-      "domain": "notion.so",
-      "visibility_score": 37.5,
-      "per_engine": {
-        "openai": 50.0,
-        "perplexity": 25.0
-      },
-      "commercial_intent": 78,
-      "quadrant": "Visibility gap",
-      "is_client": false,
-      "rank": 1,
-      "delta": 6.3,
-      "rank_delta": 0
-    },
-    {
       "brand": "Salesforce",
       "domain": "salesforce.com",
-      "visibility_score": 28.1,
+      "visibility_score": 34.4,
       "per_engine": {
-        "openai": 37.5,
+        "openai": 50.0,
         "perplexity": 18.8
       },
       "commercial_intent": 85,
       "quadrant": "Visibility gap",
       "is_client": false,
+      "rank": 1,
+      "delta": 6.3,
+      "rank_delta": 1
+    },
+    {
+      "brand": "Notion",
+      "domain": "notion.so",
+      "visibility_score": 28.1,
+      "per_engine": {
+        "openai": 37.5,
+        "perplexity": 18.8
+      },
+      "commercial_intent": 78,
+      "quadrant": "Visibility gap",
+      "is_client": false,
       "rank": 2,
-      "delta": 0.0,
-      "rank_delta": 0
+      "delta": -9.4,
+      "rank_delta": -1
     },
     {
       "brand": "Slack",
       "domain": "slack.com",
       "visibility_score": 21.9,
       "per_engine": {
-        "openai": 31.2,
-        "perplexity": 12.5
+        "openai": 37.5,
+        "perplexity": 6.2
       },
       "commercial_intent": 70,
       "quadrant": "Visibility gap",
       "is_client": false,
       "rank": 3,
-      "delta": -3.1,
+      "delta": 0.0,
       "rank_delta": 0
     },
     {
@@ -90,34 +90,19 @@
       "rank_delta": 0
     },
     {
-      "brand": "GitHub Copilot",
-      "domain": "github.com",
-      "visibility_score": 15.7,
-      "per_engine": {
-        "openai": 18.8,
-        "perplexity": 12.5
-      },
-      "commercial_intent": 76,
-      "quadrant": "Visibility gap",
-      "is_client": false,
-      "rank": 5,
-      "delta": 0.0,
-      "rank_delta": 2
-    },
-    {
       "brand": "Zapier",
       "domain": "zapier.com",
-      "visibility_score": 15.6,
+      "visibility_score": 18.7,
       "per_engine": {
-        "openai": 25.0,
+        "openai": 31.2,
         "perplexity": 6.2
       },
       "commercial_intent": 72,
       "quadrant": "Visibility gap",
       "is_client": false,
-      "rank": 6,
-      "delta": -6.3,
-      "rank_delta": -1
+      "rank": 5,
+      "delta": 3.1,
+      "rank_delta": 1
     },
     {
       "brand": "Figma",
@@ -130,39 +115,24 @@
       "commercial_intent": 74,
       "quadrant": "Visibility gap",
       "is_client": false,
-      "rank": 7,
+      "rank": 6,
       "delta": 0.0,
       "rank_delta": 1
     },
     {
-      "brand": "Asana",
-      "domain": "asana.com",
-      "visibility_score": 12.5,
-      "per_engine": {
-        "openai": 18.8,
-        "perplexity": 6.2
-      },
-      "commercial_intent": 69,
-      "quadrant": "Visibility gap",
-      "is_client": false,
-      "rank": 8,
-      "delta": 3.2,
-      "rank_delta": 2
-    },
-    {
-      "brand": "ClickUp",
-      "domain": "clickup.com",
+      "brand": "GitHub Copilot",
+      "domain": "github.com",
       "visibility_score": 12.5,
       "per_engine": {
         "openai": 12.5,
         "perplexity": 12.5
       },
-      "commercial_intent": 66,
+      "commercial_intent": 76,
       "quadrant": "Visibility gap",
       "is_client": false,
-      "rank": 9,
-      "delta": 6.3,
-      "rank_delta": 6
+      "rank": 7,
+      "delta": -3.2,
+      "rank_delta": -2
     },
     {
       "brand": "Miro",
@@ -175,24 +145,54 @@
       "commercial_intent": 67,
       "quadrant": "Visibility gap",
       "is_client": false,
-      "rank": 10,
+      "rank": 8,
       "delta": 0.0,
-      "rank_delta": -1
+      "rank_delta": 2
     },
     {
-      "brand": "Linear",
-      "domain": "linear.app",
+      "brand": "Airtable",
+      "domain": "airtable.com",
+      "visibility_score": 9.4,
+      "per_engine": {
+        "openai": 18.8,
+        "perplexity": 0.0
+      },
+      "commercial_intent": 68,
+      "quadrant": "Visibility gap",
+      "is_client": false,
+      "rank": 9,
+      "delta": 3.2,
+      "rank_delta": 5
+    },
+    {
+      "brand": "Asana",
+      "domain": "asana.com",
       "visibility_score": 9.3,
       "per_engine": {
         "openai": 12.5,
         "perplexity": 6.2
       },
-      "commercial_intent": 63,
-      "quadrant": "Low performance",
+      "commercial_intent": 69,
+      "quadrant": "Visibility gap",
+      "is_client": false,
+      "rank": 10,
+      "delta": -3.2,
+      "rank_delta": -2
+    },
+    {
+      "brand": "Monday.com",
+      "domain": "monday.com",
+      "visibility_score": 9.3,
+      "per_engine": {
+        "openai": 12.5,
+        "perplexity": 6.2
+      },
+      "commercial_intent": 71,
+      "quadrant": "Visibility gap",
       "is_client": false,
       "rank": 11,
       "delta": 3.1,
-      "rank_delta": 5
+      "rank_delta": 4
     },
     {
       "brand": "Retool",
@@ -225,30 +225,30 @@
       "rank_delta": 0
     },
     {
-      "brand": "Airtable",
-      "domain": "airtable.com",
-      "visibility_score": 6.2,
-      "per_engine": {
-        "openai": 12.5,
-        "perplexity": 0.0
-      },
-      "commercial_intent": 68,
-      "quadrant": "Visibility gap",
-      "is_client": false,
-      "rank": 14,
-      "delta": -9.5,
-      "rank_delta": -8
-    },
-    {
-      "brand": "Monday.com",
-      "domain": "monday.com",
+      "brand": "ClickUp",
+      "domain": "clickup.com",
       "visibility_score": 6.2,
       "per_engine": {
         "openai": 6.2,
         "perplexity": 6.2
       },
-      "commercial_intent": 71,
+      "commercial_intent": 66,
       "quadrant": "Visibility gap",
+      "is_client": false,
+      "rank": 14,
+      "delta": -6.3,
+      "rank_delta": -5
+    },
+    {
+      "brand": "Linear",
+      "domain": "linear.app",
+      "visibility_score": 6.2,
+      "per_engine": {
+        "openai": 6.2,
+        "perplexity": 6.2
+      },
+      "commercial_intent": 63,
+      "quadrant": "Low performance",
       "is_client": false,
       "rank": 15,
       "delta": -3.1,
@@ -267,7 +267,7 @@
       "is_client": false,
       "rank": 16,
       "delta": 0.0,
-      "rank_delta": 1
+      "rank_delta": 0
     },
     {
       "brand": "Amplitude",
@@ -281,8 +281,8 @@
       "quadrant": "Low performance",
       "is_client": false,
       "rank": 17,
-      "delta": -3.1,
-      "rank_delta": -3
+      "delta": 0.0,
+      "rank_delta": 0
     },
     {
       "brand": "Otter.ai",
@@ -296,8 +296,8 @@
       "quadrant": "Low performance",
       "is_client": false,
       "rank": 18,
-      "delta": 3.1,
-      "rank_delta": 2
+      "delta": 0.0,
+      "rank_delta": 0
     },
     {
       "brand": "Webflow",
@@ -326,9 +326,9 @@
       "quadrant": "Low performance",
       "is_client": false,
       "rank": 20,
-      "delta": -3.1,
-      "rank_delta": -2
+      "delta": 0.0,
+      "rank_delta": 0
     }
   ],
-  "previous_measured_at": "2026-11-16"
+  "previous_measured_at": "2026-11-23"
 }
