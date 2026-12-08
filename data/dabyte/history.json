@@ -20,7 +20,8 @@
     "2026-11-09",
     "2026-11-16",
     "2026-11-23",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-07"
   ],
   "panel_versions": {
     "2026-07-23": 1,
@@ -41,7 +42,8 @@
     "2026-11-09": 4,
     "2026-11-16": 4,
     "2026-11-23": 4,
-    "2026-11-30": 4
+    "2026-11-30": 4,
+    "2026-12-07": 4
   },
   "note": "Full published history of share-of-answer per brand. Each measurement is also available verbatim at /archive/<date>.json. Values are the percentage of the fixed prompt panel in which an engine named the brand. `series` is the comparable run of the current panel version only; `series_full` carries every published point with its panel_version — do not chart across version breaks.",
   "license": "CC-BY-4.0",
@@ -70,6 +72,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 9.4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 6.2
       }
     ],
     "Amplitude": [
@@ -95,6 +101,10 @@
       },
       {
         "measured_at": "2026-11-30",
+        "visibility_score": 6.2
+      },
+      {
+        "measured_at": "2026-12-07",
         "visibility_score": 6.2
       }
     ],
@@ -122,6 +132,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 9.3
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 15.6
       }
     ],
     "ClickUp": [
@@ -148,6 +162,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 6.2
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 9.3
       }
     ],
     "Copy.ai": [
@@ -173,6 +191,10 @@
       },
       {
         "measured_at": "2026-11-30",
+        "visibility_score": 0.0
+      },
+      {
+        "measured_at": "2026-12-07",
         "visibility_score": 0.0
       }
     ],
@@ -200,6 +222,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 12.5
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 15.7
       }
     ],
     "GitHub Copilot": [
@@ -226,6 +252,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 12.5
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 15.7
       }
     ],
     "HubSpot": [
@@ -251,6 +281,10 @@
       },
       {
         "measured_at": "2026-11-30",
+        "visibility_score": 21.9
+      },
+      {
+        "measured_at": "2026-12-07",
         "visibility_score": 21.9
       }
     ],
@@ -278,6 +312,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 9.3
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 9.3
       }
     ],
     "Jasper": [
@@ -303,6 +341,10 @@
       },
       {
         "measured_at": "2026-11-30",
+        "visibility_score": 6.2
+      },
+      {
+        "measured_at": "2026-12-07",
         "visibility_score": 6.2
       }
     ],
@@ -330,6 +372,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 6.2
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 6.2
       }
     ],
     "Miro": [
@@ -356,6 +402,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 12.5
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 9.3
       }
     ],
     "Monday.com": [
@@ -382,6 +432,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 9.3
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 6.2
       }
     ],
     "Notion": [
@@ -408,6 +462,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 28.1
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 31.3
       }
     ],
     "Otter.ai": [
@@ -433,6 +491,10 @@
       },
       {
         "measured_at": "2026-11-30",
+        "visibility_score": 6.2
+      },
+      {
+        "measured_at": "2026-12-07",
         "visibility_score": 6.2
       }
     ],
@@ -460,6 +522,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 9.3
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 9.3
       }
     ],
     "Salesforce": [
@@ -486,6 +552,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 34.4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 31.2
       }
     ],
     "Slack": [
@@ -512,6 +582,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 21.9
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 28.1
       }
     ],
     "Webflow": [
@@ -538,6 +612,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 3.1
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 6.2
       }
     ],
     "Zapier": [
@@ -564,6 +642,10 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 18.7
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 21.9
       }
     ]
   },
@@ -663,6 +745,11 @@
         "measured_at": "2026-11-30",
         "visibility_score": 9.4,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 6.2,
+        "panel_version": 4
       }
     ],
     "Amplitude": [
@@ -758,6 +845,11 @@
       },
       {
         "measured_at": "2026-11-30",
+        "visibility_score": 6.2,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
         "visibility_score": 6.2,
         "panel_version": 4
       }
@@ -857,6 +949,11 @@
         "measured_at": "2026-11-30",
         "visibility_score": 9.3,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 15.6,
+        "panel_version": 4
       }
     ],
     "ClickUp": [
@@ -954,6 +1051,11 @@
         "measured_at": "2026-11-30",
         "visibility_score": 6.2,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 9.3,
+        "panel_version": 4
       }
     ],
     "Copy.ai": [
@@ -1049,6 +1151,11 @@
       },
       {
         "measured_at": "2026-11-30",
+        "visibility_score": 0.0,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
         "visibility_score": 0.0,
         "panel_version": 4
       }
@@ -1148,6 +1255,11 @@
         "measured_at": "2026-11-30",
         "visibility_score": 12.5,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 15.7,
+        "panel_version": 4
       }
     ],
     "GitHub Copilot": [
@@ -1245,6 +1357,11 @@
         "measured_at": "2026-11-30",
         "visibility_score": 12.5,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 15.7,
+        "panel_version": 4
       }
     ],
     "HubSpot": [
@@ -1340,6 +1457,11 @@
       },
       {
         "measured_at": "2026-11-30",
+        "visibility_score": 21.9,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
         "visibility_score": 21.9,
         "panel_version": 4
       }
@@ -1439,6 +1561,11 @@
         "measured_at": "2026-11-30",
         "visibility_score": 9.3,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 9.3,
+        "panel_version": 4
       }
     ],
     "Jasper": [
@@ -1534,6 +1661,11 @@
       },
       {
         "measured_at": "2026-11-30",
+        "visibility_score": 6.2,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
         "visibility_score": 6.2,
         "panel_version": 4
       }
@@ -1633,6 +1765,11 @@
         "measured_at": "2026-11-30",
         "visibility_score": 6.2,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 6.2,
+        "panel_version": 4
       }
     ],
     "Miro": [
@@ -1729,6 +1866,11 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 12.5,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 9.3,
         "panel_version": 4
       }
     ],
@@ -1827,6 +1969,11 @@
         "measured_at": "2026-11-30",
         "visibility_score": 9.3,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 6.2,
+        "panel_version": 4
       }
     ],
     "Notion": [
@@ -1924,6 +2071,11 @@
         "measured_at": "2026-11-30",
         "visibility_score": 28.1,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 31.3,
+        "panel_version": 4
       }
     ],
     "Otter.ai": [
@@ -2019,6 +2171,11 @@
       },
       {
         "measured_at": "2026-11-30",
+        "visibility_score": 6.2,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
         "visibility_score": 6.2,
         "panel_version": 4
       }
@@ -2118,6 +2275,11 @@
         "measured_at": "2026-11-30",
         "visibility_score": 9.3,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 9.3,
+        "panel_version": 4
       }
     ],
     "Salesforce": [
@@ -2214,6 +2376,11 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 34.4,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 31.2,
         "panel_version": 4
       }
     ],
@@ -2312,6 +2479,11 @@
         "measured_at": "2026-11-30",
         "visibility_score": 21.9,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 28.1,
+        "panel_version": 4
       }
     ],
     "Webflow": [
@@ -2409,6 +2581,11 @@
         "measured_at": "2026-11-30",
         "visibility_score": 3.1,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 6.2,
+        "panel_version": 4
       }
     ],
     "Zapier": [
@@ -2505,6 +2682,11 @@
       {
         "measured_at": "2026-11-30",
         "visibility_score": 18.7,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-07",
+        "visibility_score": 21.9,
         "panel_version": 4
       }
     ]

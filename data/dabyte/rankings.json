@@ -1,6 +1,6 @@
 {
   "source": "DABYTE rankings, dabyte.ai",
-  "measured_at": "2026-11-30",
+  "measured_at": "2026-12-07",
   "engines": [
     "openai",
     "perplexity"
@@ -15,28 +15,39 @@
       "items": [
         {
           "rank": 1,
-          "brand": "Salesforce",
-          "value": "34.4%",
-          "visibility_score": 34.4,
+          "brand": "Notion",
+          "value": "31.3%",
+          "visibility_score": 31.3,
           "per_engine": {
-            "openai": 50.0,
+            "openai": 43.8,
             "perplexity": 18.8
           },
           "quadrant": "Visibility gap"
         },
         {
           "rank": 2,
-          "brand": "Notion",
-          "value": "28.1%",
-          "visibility_score": 28.1,
+          "brand": "Salesforce",
+          "value": "31.2%",
+          "visibility_score": 31.2,
           "per_engine": {
-            "openai": 37.5,
-            "perplexity": 18.8
+            "openai": 50.0,
+            "perplexity": 12.5
           },
           "quadrant": "Visibility gap"
         },
         {
           "rank": 3,
+          "brand": "Slack",
+          "value": "28.1%",
+          "visibility_score": 28.1,
+          "per_engine": {
+            "openai": 50.0,
+            "perplexity": 6.2
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
+          "rank": 4,
           "brand": "HubSpot",
           "value": "21.9%",
           "visibility_score": 21.9,
@@ -47,8 +58,8 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 4,
-          "brand": "Slack",
+          "rank": 5,
+          "brand": "Zapier",
           "value": "21.9%",
           "visibility_score": 21.9,
           "per_engine": {
@@ -58,23 +69,12 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 5,
-          "brand": "Zapier",
-          "value": "18.7%",
-          "visibility_score": 18.7,
-          "per_engine": {
-            "openai": 31.2,
-            "perplexity": 6.2
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
           "rank": 6,
           "brand": "Figma",
-          "value": "12.5%",
-          "visibility_score": 12.5,
+          "value": "15.7%",
+          "visibility_score": 15.7,
           "per_engine": {
-            "openai": 12.5,
+            "openai": 18.8,
             "perplexity": 12.5
           },
           "quadrant": "Visibility gap"
@@ -82,39 +82,28 @@
         {
           "rank": 7,
           "brand": "GitHub Copilot",
-          "value": "12.5%",
-          "visibility_score": 12.5,
+          "value": "15.7%",
+          "visibility_score": 15.7,
           "per_engine": {
-            "openai": 12.5,
+            "openai": 18.8,
             "perplexity": 12.5
           },
           "quadrant": "Visibility gap"
         },
         {
           "rank": 8,
-          "brand": "Miro",
-          "value": "12.5%",
-          "visibility_score": 12.5,
+          "brand": "Asana",
+          "value": "15.6%",
+          "visibility_score": 15.6,
           "per_engine": {
-            "openai": 12.5,
-            "perplexity": 12.5
+            "openai": 25.0,
+            "perplexity": 6.2
           },
           "quadrant": "Visibility gap"
         },
         {
           "rank": 9,
-          "brand": "Airtable",
-          "value": "9.4%",
-          "visibility_score": 9.4,
-          "per_engine": {
-            "openai": 18.8,
-            "perplexity": 0.0
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 10,
-          "brand": "Asana",
+          "brand": "ClickUp",
           "value": "9.3%",
           "visibility_score": 9.3,
           "per_engine": {
@@ -124,7 +113,7 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 11,
+          "rank": 10,
           "brand": "Intercom",
           "value": "9.3%",
           "visibility_score": 9.3,
@@ -135,8 +124,8 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 12,
-          "brand": "Monday.com",
+          "rank": 11,
+          "brand": "Miro",
           "value": "9.3%",
           "visibility_score": 9.3,
           "per_engine": {
@@ -146,7 +135,7 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 13,
+          "rank": 12,
           "brand": "Retool",
           "value": "9.3%",
           "visibility_score": 9.3,
@@ -155,6 +144,17 @@
             "perplexity": 6.2
           },
           "quadrant": "Low performance"
+        },
+        {
+          "rank": 13,
+          "brand": "Airtable",
+          "value": "6.2%",
+          "visibility_score": 6.2,
+          "per_engine": {
+            "openai": 12.5,
+            "perplexity": 0.0
+          },
+          "quadrant": "Visibility gap"
         },
         {
           "rank": 14,
@@ -169,17 +169,6 @@
         },
         {
           "rank": 15,
-          "brand": "ClickUp",
-          "value": "6.2%",
-          "visibility_score": 6.2,
-          "per_engine": {
-            "openai": 6.2,
-            "perplexity": 6.2
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 16,
           "brand": "Jasper",
           "value": "6.2%",
           "visibility_score": 6.2,
@@ -190,7 +179,7 @@
           "quadrant": "Low performance"
         },
         {
-          "rank": 17,
+          "rank": 16,
           "brand": "Linear",
           "value": "6.2%",
           "visibility_score": 6.2,
@@ -199,6 +188,17 @@
             "perplexity": 6.2
           },
           "quadrant": "Low performance"
+        },
+        {
+          "rank": 17,
+          "brand": "Monday.com",
+          "value": "6.2%",
+          "visibility_score": 6.2,
+          "per_engine": {
+            "openai": 6.2,
+            "perplexity": 6.2
+          },
+          "quadrant": "Visibility gap"
         },
         {
           "rank": 18,
@@ -214,10 +214,10 @@
         {
           "rank": 19,
           "brand": "Webflow",
-          "value": "3.1%",
-          "visibility_score": 3.1,
+          "value": "6.2%",
+          "visibility_score": 6.2,
           "per_engine": {
-            "openai": 6.2,
+            "openai": 12.5,
             "perplexity": 0.0
           },
           "quadrant": "Low performance"
@@ -242,50 +242,28 @@
       "items": [
         {
           "rank": 1,
-          "brand": "GitHub Copilot",
-          "value": "64",
-          "visibility_score": 12.5,
-          "per_engine": {
-            "openai": 12.5,
-            "perplexity": 12.5
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 2,
           "brand": "Monday.com",
-          "value": "62",
-          "visibility_score": 9.3,
+          "value": "65",
+          "visibility_score": 6.2,
           "per_engine": {
-            "openai": 12.5,
+            "openai": 6.2,
             "perplexity": 6.2
           },
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 3,
-          "brand": "Figma",
+          "rank": 2,
+          "brand": "Airtable",
           "value": "62",
-          "visibility_score": 12.5,
+          "visibility_score": 6.2,
           "per_engine": {
             "openai": 12.5,
-            "perplexity": 12.5
+            "perplexity": 0.0
           },
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 4,
-          "brand": "Webflow",
-          "value": "61",
-          "visibility_score": 3.1,
-          "per_engine": {
-            "openai": 6.2,
-            "perplexity": 0.0
-          },
-          "quadrant": "Low performance"
-        },
-        {
-          "rank": 5,
+          "rank": 3,
           "brand": "Intercom",
           "value": "61",
           "visibility_score": 9.3,
@@ -296,7 +274,18 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 6,
+          "rank": 4,
+          "brand": "GitHub Copilot",
+          "value": "60",
+          "visibility_score": 15.7,
+          "per_engine": {
+            "openai": 18.8,
+            "perplexity": 12.5
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
+          "rank": 5,
           "brand": "HubSpot",
           "value": "60",
           "visibility_score": 21.9,
@@ -307,20 +296,31 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 7,
-          "brand": "ClickUp",
-          "value": "60",
-          "visibility_score": 6.2,
+          "rank": 6,
+          "brand": "Figma",
+          "value": "58",
+          "visibility_score": 15.7,
           "per_engine": {
-            "openai": 6.2,
-            "perplexity": 6.2
+            "openai": 18.8,
+            "perplexity": 12.5
           },
           "quadrant": "Visibility gap"
         },
         {
+          "rank": 7,
+          "brand": "Webflow",
+          "value": "58",
+          "visibility_score": 6.2,
+          "per_engine": {
+            "openai": 12.5,
+            "perplexity": 0.0
+          },
+          "quadrant": "Low performance"
+        },
+        {
           "rank": 8,
-          "brand": "Asana",
-          "value": "60",
+          "brand": "Miro",
+          "value": "58",
           "visibility_score": 9.3,
           "per_engine": {
             "openai": 12.5,
@@ -330,17 +330,6 @@
         },
         {
           "rank": 9,
-          "brand": "Airtable",
-          "value": "59",
-          "visibility_score": 9.4,
-          "per_engine": {
-            "openai": 18.8,
-            "perplexity": 0.0
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 10,
           "brand": "Linear",
           "value": "57",
           "visibility_score": 6.2,
@@ -351,6 +340,17 @@
           "quadrant": "Low performance"
         },
         {
+          "rank": 10,
+          "brand": "ClickUp",
+          "value": "57",
+          "visibility_score": 9.3,
+          "per_engine": {
+            "openai": 12.5,
+            "perplexity": 6.2
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
           "rank": 11,
           "brand": "Copy.ai",
           "value": "55",
@@ -374,17 +374,6 @@
         },
         {
           "rank": 13,
-          "brand": "Miro",
-          "value": "54",
-          "visibility_score": 12.5,
-          "per_engine": {
-            "openai": 12.5,
-            "perplexity": 12.5
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 14,
           "brand": "Amplitude",
           "value": "54",
           "visibility_score": 6.2,
@@ -395,12 +384,23 @@
           "quadrant": "Low performance"
         },
         {
-          "rank": 15,
-          "brand": "Zapier",
-          "value": "53",
-          "visibility_score": 18.7,
+          "rank": 14,
+          "brand": "Salesforce",
+          "value": "54",
+          "visibility_score": 31.2,
           "per_engine": {
-            "openai": 31.2,
+            "openai": 50.0,
+            "perplexity": 12.5
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
+          "rank": 15,
+          "brand": "Asana",
+          "value": "53",
+          "visibility_score": 15.6,
+          "per_engine": {
+            "openai": 25.0,
             "perplexity": 6.2
           },
           "quadrant": "Visibility gap"
@@ -418,30 +418,8 @@
         },
         {
           "rank": 17,
-          "brand": "Salesforce",
-          "value": "51",
-          "visibility_score": 34.4,
-          "per_engine": {
-            "openai": 50.0,
-            "perplexity": 18.8
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 18,
-          "brand": "Notion",
+          "brand": "Zapier",
           "value": "50",
-          "visibility_score": 28.1,
-          "per_engine": {
-            "openai": 37.5,
-            "perplexity": 18.8
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 19,
-          "brand": "Slack",
-          "value": "48",
           "visibility_score": 21.9,
           "per_engine": {
             "openai": 37.5,
@@ -450,7 +428,18 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 20,
+          "rank": 18,
+          "brand": "Notion",
+          "value": "47",
+          "visibility_score": 31.3,
+          "per_engine": {
+            "openai": 43.8,
+            "perplexity": 18.8
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
+          "rank": 19,
           "brand": "Otter.ai",
           "value": "46",
           "visibility_score": 6.2,
@@ -459,6 +448,17 @@
             "perplexity": 6.2
           },
           "quadrant": "Low performance"
+        },
+        {
+          "rank": 20,
+          "brand": "Slack",
+          "value": "42",
+          "visibility_score": 28.1,
+          "per_engine": {
+            "openai": 50.0,
+            "perplexity": 6.2
+          },
+          "quadrant": "Visibility gap"
         }
       ]
     },
@@ -469,105 +469,138 @@
       "items": [
         {
           "rank": 1,
-          "brand": "Notion",
-          "value": "-9.4",
-          "visibility_score": 28.1,
+          "brand": "Asana",
+          "value": "+6.3",
+          "visibility_score": 15.6,
           "per_engine": {
-            "openai": 37.5,
-            "perplexity": 18.8
+            "openai": 25.0,
+            "perplexity": 6.2
           },
           "quadrant": "Visibility gap"
         },
         {
           "rank": 2,
-          "brand": "ClickUp",
-          "value": "-6.3",
-          "visibility_score": 6.2,
+          "brand": "Slack",
+          "value": "+6.2",
+          "visibility_score": 28.1,
           "per_engine": {
-            "openai": 6.2,
+            "openai": 50.0,
             "perplexity": 6.2
           },
           "quadrant": "Visibility gap"
         },
         {
           "rank": 3,
-          "brand": "Salesforce",
-          "value": "+6.3",
-          "visibility_score": 34.4,
-          "per_engine": {
-            "openai": 50.0,
-            "perplexity": 18.8
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 4,
           "brand": "Airtable",
-          "value": "+3.2",
-          "visibility_score": 9.4,
+          "value": "-3.2",
+          "visibility_score": 6.2,
           "per_engine": {
-            "openai": 18.8,
+            "openai": 12.5,
             "perplexity": 0.0
           },
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 5,
-          "brand": "Asana",
-          "value": "-3.2",
-          "visibility_score": 9.3,
+          "rank": 4,
+          "brand": "Figma",
+          "value": "+3.2",
+          "visibility_score": 15.7,
           "per_engine": {
-            "openai": 12.5,
-            "perplexity": 6.2
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 6,
-          "brand": "GitHub Copilot",
-          "value": "-3.2",
-          "visibility_score": 12.5,
-          "per_engine": {
-            "openai": 12.5,
+            "openai": 18.8,
             "perplexity": 12.5
           },
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 7,
-          "brand": "Linear",
-          "value": "-3.1",
-          "visibility_score": 6.2,
+          "rank": 5,
+          "brand": "GitHub Copilot",
+          "value": "+3.2",
+          "visibility_score": 15.7,
           "per_engine": {
-            "openai": 6.2,
-            "perplexity": 6.2
+            "openai": 18.8,
+            "perplexity": 12.5
           },
-          "quadrant": "Low performance"
+          "quadrant": "Visibility gap"
         },
         {
-          "rank": 8,
-          "brand": "Monday.com",
-          "value": "+3.1",
+          "rank": 6,
+          "brand": "Miro",
+          "value": "-3.2",
           "visibility_score": 9.3,
           "per_engine": {
             "openai": 12.5,
             "perplexity": 6.2
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
+          "rank": 7,
+          "brand": "Notion",
+          "value": "+3.2",
+          "visibility_score": 31.3,
+          "per_engine": {
+            "openai": 43.8,
+            "perplexity": 18.8
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
+          "rank": 8,
+          "brand": "Salesforce",
+          "value": "-3.2",
+          "visibility_score": 31.2,
+          "per_engine": {
+            "openai": 50.0,
+            "perplexity": 12.5
           },
           "quadrant": "Visibility gap"
         },
         {
           "rank": 9,
           "brand": "Zapier",
-          "value": "+3.1",
-          "visibility_score": 18.7,
+          "value": "+3.2",
+          "visibility_score": 21.9,
           "per_engine": {
-            "openai": 31.2,
+            "openai": 37.5,
             "perplexity": 6.2
           },
           "quadrant": "Visibility gap"
         },
         {
           "rank": 10,
+          "brand": "ClickUp",
+          "value": "+3.1",
+          "visibility_score": 9.3,
+          "per_engine": {
+            "openai": 12.5,
+            "perplexity": 6.2
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
+          "rank": 11,
+          "brand": "Monday.com",
+          "value": "-3.1",
+          "visibility_score": 6.2,
+          "per_engine": {
+            "openai": 6.2,
+            "perplexity": 6.2
+          },
+          "quadrant": "Visibility gap"
+        },
+        {
+          "rank": 12,
+          "brand": "Webflow",
+          "value": "+3.1",
+          "visibility_score": 6.2,
+          "per_engine": {
+            "openai": 12.5,
+            "perplexity": 0.0
+          },
+          "quadrant": "Low performance"
+        },
+        {
+          "rank": 13,
           "brand": "Amplitude",
           "value": "+0.0",
           "visibility_score": 6.2,
@@ -578,7 +611,7 @@
           "quadrant": "Low performance"
         },
         {
-          "rank": 11,
+          "rank": 14,
           "brand": "Copy.ai",
           "value": "+0.0",
           "visibility_score": 0.0,
@@ -589,18 +622,7 @@
           "quadrant": "Low performance"
         },
         {
-          "rank": 12,
-          "brand": "Figma",
-          "value": "+0.0",
-          "visibility_score": 12.5,
-          "per_engine": {
-            "openai": 12.5,
-            "perplexity": 12.5
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 13,
+          "rank": 15,
           "brand": "HubSpot",
           "value": "+0.0",
           "visibility_score": 21.9,
@@ -611,7 +633,7 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 14,
+          "rank": 16,
           "brand": "Intercom",
           "value": "+0.0",
           "visibility_score": 9.3,
@@ -622,7 +644,7 @@
           "quadrant": "Visibility gap"
         },
         {
-          "rank": 15,
+          "rank": 17,
           "brand": "Jasper",
           "value": "+0.0",
           "visibility_score": 6.2,
@@ -633,18 +655,18 @@
           "quadrant": "Low performance"
         },
         {
-          "rank": 16,
-          "brand": "Miro",
+          "rank": 18,
+          "brand": "Linear",
           "value": "+0.0",
-          "visibility_score": 12.5,
+          "visibility_score": 6.2,
           "per_engine": {
-            "openai": 12.5,
-            "perplexity": 12.5
+            "openai": 6.2,
+            "perplexity": 6.2
           },
-          "quadrant": "Visibility gap"
+          "quadrant": "Low performance"
         },
         {
-          "rank": 17,
+          "rank": 19,
           "brand": "Otter.ai",
           "value": "+0.0",
           "visibility_score": 6.2,
@@ -655,35 +677,13 @@
           "quadrant": "Low performance"
         },
         {
-          "rank": 18,
+          "rank": 20,
           "brand": "Retool",
           "value": "+0.0",
           "visibility_score": 9.3,
           "per_engine": {
             "openai": 12.5,
             "perplexity": 6.2
-          },
-          "quadrant": "Low performance"
-        },
-        {
-          "rank": 19,
-          "brand": "Slack",
-          "value": "+0.0",
-          "visibility_score": 21.9,
-          "per_engine": {
-            "openai": 37.5,
-            "perplexity": 6.2
-          },
-          "quadrant": "Visibility gap"
-        },
-        {
-          "rank": 20,
-          "brand": "Webflow",
-          "value": "+0.0",
-          "visibility_score": 3.1,
-          "per_engine": {
-            "openai": 6.2,
-            "perplexity": 0.0
           },
           "quadrant": "Low performance"
         }
