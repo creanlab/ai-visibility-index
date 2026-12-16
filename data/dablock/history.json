@@ -19,7 +19,8 @@
     "2026-11-16",
     "2026-11-23",
     "2026-11-30",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-14"
   ],
   "panel_versions": {
     "2026-07-28": 1,
@@ -39,7 +40,8 @@
     "2026-11-16": 4,
     "2026-11-23": 4,
     "2026-11-30": 4,
-    "2026-12-07": 4
+    "2026-12-07": 4,
+    "2026-12-14": 4
   },
   "note": "Full published history of share-of-answer per brand. Each measurement is also available verbatim at /archive/<date>.json. Values are the percentage of the fixed prompt panel in which an engine named the brand. `series` is the comparable run of the current panel version only; `series_full` carries every published point with its panel_version — do not chart across version breaks.",
   "license": "CC-BY-4.0",
@@ -72,6 +74,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 6.2
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 9.3
       }
     ],
     "Arbitrum": [
@@ -102,6 +108,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 15.6
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 15.7
       }
     ],
     "Binance": [
@@ -131,6 +141,10 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 21.9
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 21.9
       }
     ],
@@ -162,6 +176,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 0.0
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 0.0
       }
     ],
     "Chainalysis": [
@@ -191,6 +209,10 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 6.2
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 6.2
       }
     ],
@@ -222,6 +244,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 15.7
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 18.8
       }
     ],
     "CoinMarketCap": [
@@ -251,6 +277,10 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 12.5
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 12.5
       }
     ],
@@ -282,6 +312,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 12.5
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 15.7
       }
     ],
     "Coinbase": [
@@ -311,6 +345,10 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 31.2
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 31.2
       }
     ],
@@ -342,6 +380,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 6.2
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 6.2
       }
     ],
     "Dune Analytics": [
@@ -371,6 +413,10 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 0.0
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 0.0
       }
     ],
@@ -402,6 +448,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 3.1
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 0.0
       }
     ],
     "Koinly": [
@@ -432,6 +482,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 12.5
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 15.7
       }
     ],
     "Kraken": [
@@ -462,6 +516,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 21.9
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 28.1
       }
     ],
     "Ledger": [
@@ -492,6 +550,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 21.9
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 25.0
       }
     ],
     "Lido": [
@@ -521,6 +583,10 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 3.1
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 3.1
       }
     ],
@@ -552,6 +618,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 9.4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 9.4
       }
     ],
     "MoonPay": [
@@ -581,6 +651,10 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 0.0
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 0.0
       }
     ],
@@ -612,6 +686,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 6.2
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 6.2
       }
     ],
     "OpenZeppelin": [
@@ -641,6 +719,10 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 6.2
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 6.2
       }
     ],
@@ -672,6 +754,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 12.5
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 6.2
       }
     ],
     "Polygon": [
@@ -702,6 +788,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 12.5
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 9.4
       }
     ],
     "Trezor": [
@@ -732,6 +822,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 15.7
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 12.5
       }
     ],
     "Uniswap": [
@@ -762,6 +856,10 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 9.3
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 12.5
       }
     ]
   },
@@ -856,6 +954,11 @@
         "measured_at": "2026-12-07",
         "visibility_score": 6.2,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 9.3,
+        "panel_version": 4
       }
     ],
     "Arbitrum": [
@@ -948,6 +1051,11 @@
         "measured_at": "2026-12-07",
         "visibility_score": 15.6,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 15.7,
+        "panel_version": 4
       }
     ],
     "Binance": [
@@ -1038,6 +1146,11 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 21.9,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 21.9,
         "panel_version": 4
       }
@@ -1132,6 +1245,11 @@
         "measured_at": "2026-12-07",
         "visibility_score": 0.0,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 0.0,
+        "panel_version": 4
       }
     ],
     "Chainalysis": [
@@ -1222,6 +1340,11 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 6.2,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 6.2,
         "panel_version": 4
       }
@@ -1316,6 +1439,11 @@
         "measured_at": "2026-12-07",
         "visibility_score": 15.7,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 18.8,
+        "panel_version": 4
       }
     ],
     "CoinMarketCap": [
@@ -1406,6 +1534,11 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 12.5,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 12.5,
         "panel_version": 4
       }
@@ -1500,6 +1633,11 @@
         "measured_at": "2026-12-07",
         "visibility_score": 12.5,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 15.7,
+        "panel_version": 4
       }
     ],
     "Coinbase": [
@@ -1590,6 +1728,11 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 31.2,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 31.2,
         "panel_version": 4
       }
@@ -1684,6 +1827,11 @@
         "measured_at": "2026-12-07",
         "visibility_score": 6.2,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 6.2,
+        "panel_version": 4
       }
     ],
     "Dune Analytics": [
@@ -1774,6 +1922,11 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 0.0,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 0.0,
         "panel_version": 4
       }
@@ -1868,6 +2021,11 @@
         "measured_at": "2026-12-07",
         "visibility_score": 3.1,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 0.0,
+        "panel_version": 4
       }
     ],
     "Koinly": [
@@ -1959,6 +2117,11 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 12.5,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 15.7,
         "panel_version": 4
       }
     ],
@@ -2052,6 +2215,11 @@
         "measured_at": "2026-12-07",
         "visibility_score": 21.9,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 28.1,
+        "panel_version": 4
       }
     ],
     "Ledger": [
@@ -2144,6 +2312,11 @@
         "measured_at": "2026-12-07",
         "visibility_score": 21.9,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 25.0,
+        "panel_version": 4
       }
     ],
     "Lido": [
@@ -2234,6 +2407,11 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 3.1,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 3.1,
         "panel_version": 4
       }
@@ -2328,6 +2506,11 @@
         "measured_at": "2026-12-07",
         "visibility_score": 9.4,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 9.4,
+        "panel_version": 4
       }
     ],
     "MoonPay": [
@@ -2418,6 +2601,11 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 0.0,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 0.0,
         "panel_version": 4
       }
@@ -2512,6 +2700,11 @@
         "measured_at": "2026-12-07",
         "visibility_score": 6.2,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 6.2,
+        "panel_version": 4
       }
     ],
     "OpenZeppelin": [
@@ -2602,6 +2795,11 @@
       },
       {
         "measured_at": "2026-12-07",
+        "visibility_score": 6.2,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
         "visibility_score": 6.2,
         "panel_version": 4
       }
@@ -2696,6 +2894,11 @@
         "measured_at": "2026-12-07",
         "visibility_score": 12.5,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 6.2,
+        "panel_version": 4
       }
     ],
     "Polygon": [
@@ -2787,6 +2990,11 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 12.5,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 9.4,
         "panel_version": 4
       }
     ],
@@ -2880,6 +3088,11 @@
         "measured_at": "2026-12-07",
         "visibility_score": 15.7,
         "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 12.5,
+        "panel_version": 4
       }
     ],
     "Uniswap": [
@@ -2971,6 +3184,11 @@
       {
         "measured_at": "2026-12-07",
         "visibility_score": 9.3,
+        "panel_version": 4
+      },
+      {
+        "measured_at": "2026-12-14",
+        "visibility_score": 12.5,
         "panel_version": 4
       }
     ]
