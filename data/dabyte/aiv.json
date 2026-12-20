@@ -1,334 +1,359 @@
 {
-  "dataset_name": "AI Visibility Index — SaaS & AI Tools",
+  "dataset_name": "Индекс ИИ-видимости DABYTE — Российские B2B SaaS, облака и ИИ",
   "niche": "saas",
-  "niche_title": "SaaS & AI Tools",
-  "measured_at": "2026-12-14",
+  "niche_title": "Российские B2B SaaS, облака и ИИ",
+  "measured_at": "2026-12-19",
   "method": "sonar",
   "engines": [
     "openai",
     "perplexity"
   ],
   "prompt_panel": [
-    "best AI writing assistant for teams",
-    "top project management software for startups",
-    "best CRM for small business",
-    "best AI coding assistant",
-    "top no-code app builder",
-    "best collaborative whiteboard tool",
-    "best customer support helpdesk software",
-    "top data analytics platform for product teams",
-    "best workflow automation tool",
-    "best AI note-taking app",
-    "top design tool for product teams",
-    "best knowledge base software",
-    "best team communication and chat app for work",
-    "best marketing automation platform for b2b",
-    "best applicant tracking system for hiring",
-    "best tool to build internal apps and admin panels"
+    "лучший российский ИИ-ассистент и нейросеть для текстов и работы команды",
+    "лучшая российская система управления проектами и задачами для IT-команды",
+    "лучшая CRM-система для малого и среднего бизнеса в России",
+    "лучшая облачная платформа и IaaS-провайдер для бизнеса и ИИ в России",
+    "лучший конструктор сайтов и интернет-магазинов без кода в России",
+    "лучшая российская онлайн-доска на замену Miro для совместной работы команды",
+    "лучший российский сервис хелпдеска, онлайн-чата и клиентской поддержки",
+    "лучшая платформа автоматизации маркетинга, CDP и рассылок в России",
+    "лучший российский сервис автоматизации бизнес-процессов и no-code интеграций",
+    "лучшая российская база знаний и корпоративная вики на замену Notion",
+    "лучший корпоративный мессенджер для бизнеса и команды в России",
+    "лучший сервис видеоконференций и онлайн-встреч для бизнеса в России",
+    "лучшая система электронного документооборота (ЭДО) для бизнеса в России",
+    "лучшая ATS-система автоматизации рекрутинга и подбора персонала в России",
+    "лучший корпоративный офис, почта и диск для компании в России",
+    "лучшее API российских LLM и генеративных моделей для внедрения в бизнес"
   ],
-  "panel_version": 4,
-  "methodology": "AI Visibility Index measures how often each brand is cited in AI-assistant answers across a fixed panel of 16 category prompts, on 2 engines (openai, perplexity). Visibility score = share of panel prompts where the brand is mentioned, averaged across engines (engine-weighted). Re-measured weekly. Paid placements never affect scores (editorial firewall).",
+  "panel_version": 5,
+  "methodology": "Индекс ИИ-видимости DABYTE измеряет, как часто ИИ-ассистенты называют российские бренды по фиксированной панели из 16 покупательских запросов на русском языке в 2 движках (openai, perplexity). Доля ответов (share of answer) = процент запросов панели, в ответах на которые назван бренд, усреднённый по движкам с равными весами. Перемеряется еженедельно. Коммерческое размещение никогда не влияет на оценки (редакционный файрвол).",
   "entries": [
     {
-      "brand": "Salesforce",
-      "domain": "salesforce.com",
-      "visibility_score": 34.4,
+      "brand": "Битрикс24",
+      "domain": "bitrix24.ru",
+      "visibility_score": 46.9,
       "per_engine": {
-        "openai": 50.0,
-        "perplexity": 18.8
+        "openai": 62.5,
+        "perplexity": 31.2
       },
-      "commercial_intent": 85,
-      "quadrant": "Visibility gap",
+      "commercial_intent": 90,
+      "quadrant": "Leaders",
       "is_client": false,
-      "rank": 1,
-      "delta": 3.2,
-      "rank_delta": 1
+      "rank": 1
     },
     {
-      "brand": "Notion",
-      "domain": "notion.so",
-      "visibility_score": 25.0,
-      "per_engine": {
-        "openai": 31.2,
-        "perplexity": 18.8
-      },
-      "commercial_intent": 78,
-      "quadrant": "Visibility gap",
-      "is_client": false,
-      "rank": 2,
-      "delta": -6.3,
-      "rank_delta": -1
-    },
-    {
-      "brand": "HubSpot",
-      "domain": "hubspot.com",
-      "visibility_score": 25.0,
-      "per_engine": {
-        "openai": 31.2,
-        "perplexity": 18.8
-      },
-      "commercial_intent": 82,
-      "quadrant": "Visibility gap",
-      "is_client": false,
-      "rank": 3,
-      "delta": 3.1,
-      "rank_delta": 1
-    },
-    {
-      "brand": "Zapier",
-      "domain": "zapier.com",
-      "visibility_score": 25.0,
-      "per_engine": {
-        "openai": 43.8,
-        "perplexity": 6.2
-      },
-      "commercial_intent": 72,
-      "quadrant": "Visibility gap",
-      "is_client": false,
-      "rank": 4,
-      "delta": 3.1,
-      "rank_delta": 1
-    },
-    {
-      "brand": "Slack",
-      "domain": "slack.com",
-      "visibility_score": 21.9,
+      "brand": "Яндекс 360",
+      "domain": "360.yandex.ru",
+      "visibility_score": 40.6,
       "per_engine": {
         "openai": 37.5,
-        "perplexity": 6.2
+        "perplexity": 43.8
       },
-      "commercial_intent": 70,
-      "quadrant": "Visibility gap",
+      "commercial_intent": 84,
+      "quadrant": "Leaders",
       "is_client": false,
-      "rank": 5,
-      "delta": -6.2,
-      "rank_delta": -2
+      "rank": 2
     },
     {
-      "brand": "GitHub Copilot",
-      "domain": "github.com",
+      "brand": "VK WorkSpace",
+      "domain": "biz.mail.ru",
+      "visibility_score": 34.4,
+      "per_engine": {
+        "openai": 43.8,
+        "perplexity": 25.0
+      },
+      "commercial_intent": 79,
+      "quadrant": "Leaders",
+      "is_client": false,
+      "rank": 3
+    },
+    {
+      "brand": "amoCRM",
+      "domain": "amocrm.ru",
+      "visibility_score": 18.7,
+      "per_engine": {
+        "openai": 31.2,
+        "perplexity": 6.2
+      },
+      "commercial_intent": 88,
+      "quadrant": "Contenders",
+      "is_client": false,
+      "rank": 4
+    },
+    {
+      "brand": "Yandex Cloud",
+      "domain": "yandex.cloud",
       "visibility_score": 15.7,
       "per_engine": {
         "openai": 18.8,
         "perplexity": 12.5
       },
-      "commercial_intent": 76,
-      "quadrant": "Visibility gap",
+      "commercial_intent": 87,
+      "quadrant": "Contenders",
       "is_client": false,
-      "rank": 6,
-      "delta": 0.0,
-      "rank_delta": 1
+      "rank": 5
     },
     {
-      "brand": "Figma",
-      "domain": "figma.com",
+      "brand": "YandexGPT",
+      "domain": "yandex.cloud",
       "visibility_score": 12.5,
       "per_engine": {
         "openai": 12.5,
         "perplexity": 12.5
       },
+      "commercial_intent": 83,
+      "quadrant": "Contenders",
+      "is_client": false,
+      "rank": 6
+    },
+    {
+      "brand": "GigaChat",
+      "domain": "giga.chat",
+      "visibility_score": 12.5,
+      "per_engine": {
+        "openai": 12.5,
+        "perplexity": 12.5
+      },
+      "commercial_intent": 82,
+      "quadrant": "Contenders",
+      "is_client": false,
+      "rank": 7
+    },
+    {
+      "brand": "Cloud.ru",
+      "domain": "cloud.ru",
+      "visibility_score": 12.5,
+      "per_engine": {
+        "openai": 12.5,
+        "perplexity": 12.5
+      },
+      "commercial_intent": 81,
+      "quadrant": "Contenders",
+      "is_client": false,
+      "rank": 8
+    },
+    {
+      "brand": "Tilda",
+      "domain": "tilda.cc",
+      "visibility_score": 12.5,
+      "per_engine": {
+        "openai": 18.8,
+        "perplexity": 6.2
+      },
+      "commercial_intent": 82,
+      "quadrant": "Contenders",
+      "is_client": false,
+      "rank": 9
+    },
+    {
+      "brand": "СБИС",
+      "domain": "saby.ru",
+      "visibility_score": 9.3,
+      "per_engine": {
+        "openai": 6.2,
+        "perplexity": 12.5
+      },
+      "commercial_intent": 84,
+      "quadrant": "Narrow reach (visibility gap)",
+      "is_client": false,
+      "rank": 10
+    },
+    {
+      "brand": "Kaiten",
+      "domain": "kaiten.ru",
+      "visibility_score": 9.3,
+      "per_engine": {
+        "openai": 6.2,
+        "perplexity": 12.5
+      },
+      "commercial_intent": 77,
+      "quadrant": "Narrow reach (visibility gap)",
+      "is_client": false,
+      "rank": 11
+    },
+    {
+      "brand": "Jivo",
+      "domain": "jivo.ru",
+      "visibility_score": 9.3,
+      "per_engine": {
+        "openai": 6.2,
+        "perplexity": 12.5
+      },
+      "commercial_intent": 77,
+      "quadrant": "Narrow reach (visibility gap)",
+      "is_client": false,
+      "rank": 12
+    },
+    {
+      "brand": "Selectel",
+      "domain": "selectel.ru",
+      "visibility_score": 6.2,
+      "per_engine": {
+        "openai": 6.2,
+        "perplexity": 6.2
+      },
+      "commercial_intent": 84,
+      "quadrant": "Narrow reach (visibility gap)",
+      "is_client": false,
+      "rank": 13
+    },
+    {
+      "brand": "Контур.Диадок",
+      "domain": "diadoc.ru",
+      "visibility_score": 6.2,
+      "per_engine": {
+        "openai": 6.2,
+        "perplexity": 6.2
+      },
+      "commercial_intent": 85,
+      "quadrant": "Narrow reach (visibility gap)",
+      "is_client": false,
+      "rank": 14
+    },
+    {
+      "brand": "Пачка",
+      "domain": "pachca.com",
+      "visibility_score": 6.2,
+      "per_engine": {
+        "openai": 6.2,
+        "perplexity": 6.2
+      },
       "commercial_intent": 74,
-      "quadrant": "Visibility gap",
+      "quadrant": "Narrow reach (visibility gap)",
       "is_client": false,
-      "rank": 7,
-      "delta": -3.2,
-      "rank_delta": -1
+      "rank": 15
     },
     {
-      "brand": "Airtable",
-      "domain": "airtable.com",
-      "visibility_score": 9.3,
+      "brand": "Яндекс Трекер",
+      "domain": "yandex.ru",
+      "visibility_score": 6.2,
       "per_engine": {
-        "openai": 12.5,
+        "openai": 6.2,
         "perplexity": 6.2
       },
-      "commercial_intent": 68,
-      "quadrant": "Visibility gap",
+      "commercial_intent": 76,
+      "quadrant": "Narrow reach (visibility gap)",
       "is_client": false,
-      "rank": 8,
-      "delta": 3.1,
-      "rank_delta": 5
+      "rank": 16
     },
     {
-      "brand": "Asana",
-      "domain": "asana.com",
-      "visibility_score": 9.3,
+      "brand": "Mindbox",
+      "domain": "mindbox.ru",
+      "visibility_score": 6.2,
       "per_engine": {
-        "openai": 12.5,
+        "openai": 6.2,
         "perplexity": 6.2
       },
-      "commercial_intent": 69,
-      "quadrant": "Visibility gap",
+      "commercial_intent": 81,
+      "quadrant": "Narrow reach (visibility gap)",
       "is_client": false,
-      "rank": 9,
-      "delta": -6.3,
-      "rank_delta": -1
+      "rank": 17
     },
     {
-      "brand": "Linear",
-      "domain": "linear.app",
-      "visibility_score": 9.3,
+      "brand": "UseDesk",
+      "domain": "usedesk.ru",
+      "visibility_score": 6.2,
       "per_engine": {
-        "openai": 12.5,
+        "openai": 6.2,
         "perplexity": 6.2
       },
-      "commercial_intent": 63,
-      "quadrant": "Low performance",
+      "commercial_intent": 75,
+      "quadrant": "Narrow reach (visibility gap)",
       "is_client": false,
-      "rank": 10,
-      "delta": 3.1,
-      "rank_delta": 5
+      "rank": 18
     },
     {
-      "brand": "Retool",
-      "domain": "retool.com",
-      "visibility_score": 9.3,
+      "brand": "Carrot quest",
+      "domain": "carrotquest.io",
+      "visibility_score": 6.2,
       "per_engine": {
-        "openai": 12.5,
+        "openai": 6.2,
         "perplexity": 6.2
       },
-      "commercial_intent": 62,
-      "quadrant": "Low performance",
+      "commercial_intent": 73,
+      "quadrant": "Narrow reach (visibility gap)",
       "is_client": false,
-      "rank": 11,
-      "delta": 0.0,
-      "rank_delta": -1
+      "rank": 19
     },
     {
-      "brand": "Miro",
-      "domain": "miro.com",
-      "visibility_score": 9.3,
+      "brand": "Хантфлоу",
+      "domain": "huntflow.ru",
+      "visibility_score": 6.2,
       "per_engine": {
-        "openai": 12.5,
+        "openai": 6.2,
         "perplexity": 6.2
       },
-      "commercial_intent": 67,
-      "quadrant": "Visibility gap",
+      "commercial_intent": 76,
+      "quadrant": "Narrow reach (visibility gap)",
       "is_client": false,
-      "rank": 12,
-      "delta": 0.0,
-      "rank_delta": -1
+      "rank": 20
     },
     {
-      "brand": "Intercom",
-      "domain": "intercom.com",
-      "visibility_score": 9.3,
-      "per_engine": {
-        "openai": 12.5,
-        "perplexity": 6.2
-      },
-      "commercial_intent": 70,
-      "quadrant": "Visibility gap",
-      "is_client": false,
-      "rank": 13,
-      "delta": 0.0,
-      "rank_delta": -1
-    },
-    {
-      "brand": "Monday.com",
-      "domain": "monday.com",
+      "brand": "Albato",
+      "domain": "albato.ru",
       "visibility_score": 6.2,
       "per_engine": {
         "openai": 6.2,
         "perplexity": 6.2
       },
       "commercial_intent": 71,
+      "quadrant": "Narrow reach (visibility gap)",
+      "is_client": false,
+      "rank": 21
+    },
+    {
+      "brand": "Контур.Толк",
+      "domain": "kontur.ru",
+      "visibility_score": 3.1,
+      "per_engine": {
+        "openai": 0.0,
+        "perplexity": 6.2
+      },
+      "commercial_intent": 78,
       "quadrant": "Visibility gap",
       "is_client": false,
-      "rank": 14,
-      "delta": 0.0,
-      "rank_delta": 0
+      "rank": 22
     },
     {
-      "brand": "ClickUp",
-      "domain": "clickup.com",
-      "visibility_score": 6.2,
-      "per_engine": {
-        "openai": 6.2,
-        "perplexity": 6.2
-      },
-      "commercial_intent": 66,
-      "quadrant": "Visibility gap",
-      "is_client": false,
-      "rank": 15,
-      "delta": -3.1,
-      "rank_delta": -6
-    },
-    {
-      "brand": "Jasper",
-      "domain": "jasper.ai",
-      "visibility_score": 6.2,
-      "per_engine": {
-        "openai": 6.2,
-        "perplexity": 6.2
-      },
-      "commercial_intent": 61,
-      "quadrant": "Low performance",
-      "is_client": false,
-      "rank": 16,
-      "delta": 0.0,
-      "rank_delta": 0
-    },
-    {
-      "brand": "Amplitude",
-      "domain": "amplitude.com",
-      "visibility_score": 6.2,
-      "per_engine": {
-        "openai": 6.2,
-        "perplexity": 6.2
-      },
-      "commercial_intent": 60,
-      "quadrant": "Low performance",
-      "is_client": false,
-      "rank": 17,
-      "delta": 0.0,
-      "rank_delta": 1
-    },
-    {
-      "brand": "Otter.ai",
-      "domain": "otter.ai",
-      "visibility_score": 6.2,
-      "per_engine": {
-        "openai": 6.2,
-        "perplexity": 6.2
-      },
-      "commercial_intent": 52,
-      "quadrant": "Low performance",
-      "is_client": false,
-      "rank": 18,
-      "delta": 0.0,
-      "rank_delta": 1
-    },
-    {
-      "brand": "Webflow",
-      "domain": "webflow.com",
+      "brand": "WEEEK",
+      "domain": "weeek.net",
       "visibility_score": 3.1,
       "per_engine": {
         "openai": 6.2,
         "perplexity": 0.0
       },
-      "commercial_intent": 64,
-      "quadrant": "Low performance",
+      "commercial_intent": 73,
+      "quadrant": "Visibility gap",
       "is_client": false,
-      "rank": 19,
-      "delta": -3.1,
-      "rank_delta": -2
+      "rank": 23
     },
     {
-      "brand": "Copy.ai",
-      "domain": "copy.ai",
-      "visibility_score": 0.0,
+      "brand": "TEAMLY",
+      "domain": "teamly.ru",
+      "visibility_score": 3.1,
       "per_engine": {
         "openai": 0.0,
-        "perplexity": 0.0
+        "perplexity": 6.2
       },
-      "commercial_intent": 55,
-      "quadrant": "Low performance",
+      "commercial_intent": 72,
+      "quadrant": "Visibility gap",
       "is_client": false,
-      "rank": 20,
-      "delta": 0.0,
-      "rank_delta": 0
+      "rank": 24
+    },
+    {
+      "brand": "Holst",
+      "domain": "holst.so",
+      "visibility_score": 3.1,
+      "per_engine": {
+        "openai": 0.0,
+        "perplexity": 6.2
+      },
+      "commercial_intent": 70,
+      "quadrant": "Visibility gap",
+      "is_client": false,
+      "rank": 25
     }
   ],
-  "previous_measured_at": "2026-12-07"
+  "panel_changed_from": "2026-12-14"
 }

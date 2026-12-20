@@ -2,63 +2,54 @@
 license: cc-by-4.0
 language:
 - en
+- ru
 pretty_name: AI Visibility Index (dabyte.ai + dablock.ai)
 tags:
 - ai-visibility
 - share-of-answer
+- aeo
+- geo
 - llm
 - chatgpt
 - perplexity
-- gemini
 - saas
 - crypto
+- web3
 - benchmark
 - time-series
 size_categories:
-- n<1K
+- 1K<n<10K
 ---
 
-# AI Visibility Index — weekly share-of-answer for SaaS and crypto brands
+# AI Visibility Index — Weekly Share-of-Answer Benchmarks (`dabyte.ai` + `dablock.ai`)
 
-Weekly measurements of **which brands AI assistants actually name** when a buyer
-asks a category question. Published as open data by [VECTORY](https://vectory.space)
-on two data desks:
+Weekly measurements of **which brands AI assistants actually name** when buyers ask category questions across a frozen, versioned 16-prompt panel (ChatGPT & Perplexity, 3 runs per prompt):
 
-- **[dabyte.ai](https://dabyte.ai/)** — SaaS & AI tools (20 brands)
-- **[dablock.ai](https://dablock.ai/)** — Crypto & Web3 (24 brands)
+- **[dabyte.ai](https://dabyte.ai/)** — **Russian B2B SaaS, Cloud & AI** (`panel v5`, 25 Russian platforms + 21-week archived Global SaaS `v1–v4` series), published by **[DAYTO](https://dayto.ai/)**.
+- **[dablock.ai](https://dablock.ai/)** — **Global Crypto & Web3** (`panel v4`, 24 global exchanges, wallets, DeFi protocols, L2s, and auditors, 20+ weekly snapshots), published by **[VECTORY](https://vectory.space/)**.
 
-**Metric:** share of answer — the percentage of a fixed, frozen, versioned panel of
-16 category buyer prompts in which an answer engine names the brand.
-**Engines:** ChatGPT (OpenAI), Perplexity, Google Gemini. Re-measured weekly.
+## Live Keyless Endpoints (CC BY 4.0)
 
-The canonical, always-current data lives on the domains (no key, no sign-up):
+- **DABYTE (RU B2B SaaS, Cloud & AI):** https://dabyte.ai/api/aiv.json · https://dabyte.ai/api/history.json · https://dabyte.ai/aiv.csv · MCP `POST https://dabyte.ai/mcp`
+- **DABLOCK (Global Crypto & Web3):** https://dablock.ai/api/aiv.json · https://dablock.ai/api/history.json · https://dablock.ai/aiv.csv · MCP `POST https://dablock.ai/mcp`
 
-- https://dabyte.ai/api/aiv.json · https://dabyte.ai/api/history.json · https://dabyte.ai/aiv.csv
-- https://dablock.ai/api/aiv.json · https://dablock.ai/api/history.json · https://dablock.ai/aiv.csv
+Every historical weekly snapshot is archived verbatim at https://dabyte.ai/archive/ and https://dablock.ai/archive/. Placement in the index cannot be bought (`editorial firewall`); every record carries an `is_client` boolean flag.
 
-Every past measurement is archived verbatim at a permanent URL
-(https://dabyte.ai/archive/, https://dablock.ai/archive/), so any published delta
-can be recomputed by a third party. Placement in the index cannot be bought;
-every record carries an `is_client` flag so that claim is verifiable.
+## Schema (`aiv.json` → `entries[]`)
 
-## Fields (aiv.json → entries[])
-
-| field | meaning |
+| Field | Description |
 |---|---|
-| `brand`, `domain` | tracked brand and its primary domain |
-| `visibility_score` | share of answer, engine-weighted, 0–100 |
-| `per_engine` | share of answer per engine (openai / perplexity / gemini) |
-| `rank` | position in the index |
-| `commercial_intent` | category buyer-intent score, 0–100 |
-| `quadrant` | Leaders / Visibility gap / Low conversion / Low performance |
-| `panel_version` | version of the frozen prompt panel that produced the score |
-| `is_client` | whether the brand has any commercial relationship with the publisher |
+| `brand`, `domain` | Tracked brand name and canonical domain |
+| `visibility_score` | Share of answer across measured engines (0–100%) |
+| `per_engine` | Per-engine share of answer (`openai`, `perplexity`) |
+| `rank` | Rank in the current weekly release (`1` = highest share of answer) |
+| `delta` | Percentage-point change vs. previous release of the same `panel_version` |
+| `commercial_intent` | Category buyer-intent weight (`0–100`) |
+| `quadrant` | AI standing quadrant (`Leaders`, `Contenders`, `Narrow reach`, `Visibility gap`) |
+| `panel_version` | Frozen prompt-panel version (`5` for DABYTE RU, `4` for DABLOCK Global) |
+| `is_client` | Explicit disclosure flag (`false` = no commercial relationship) |
 
 ## Citation
 
-> DABYTE AI Visibility Index — SaaS & AI Tools. dabyte.ai
-> DABLOCK AI Visibility Index — Crypto & Web3. dablock.ai
-
-**Disambiguation:** dabyte.ai is not affiliated with databyte.tech; dablock.ai is
-not affiliated with dablock.com. The AI Visibility Index lives only at
-https://dabyte.ai/ and https://dablock.ai/.
+> DABYTE AI Visibility Index — Russian B2B SaaS, Cloud & AI (dabyte.ai, published by DAYTO, dayto.ai)
+> DABLOCK AI Visibility Index — Global Crypto & Web3 (dablock.ai, published by VECTORY, vectory.space)

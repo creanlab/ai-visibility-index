@@ -26,15 +26,30 @@ import urllib.error
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
-SITE_ROOT = pathlib.Path(os.getenv("AIV_SITE_ROOT", "/srv/sites"))
+_DEFAULT_SITE_ROOT = "/opt/vectory-site" if pathlib.Path("/opt/vectory-site").is_dir() else "/srv/sites"
+SITE_ROOT = pathlib.Path(os.getenv("AIV_SITE_ROOT", _DEFAULT_SITE_ROOT))
 PROTOCOL_VERSIONS = {"2024-11-05", "2025-03-26", "2025-06-18"}
 LATEST = "2025-06-18"
 
 SITES = {
-    "dabyte.ai": {"key": "dabyte", "domain": "dabyte.ai",
-                  "brand": "DABYTE", "niche": "SaaS & AI tools"},
-    "dablock.ai": {"key": "dablock", "domain": "dablock.ai",
-                   "brand": "DABLOCK", "niche": "crypto/Web3"},
+    "dabyte.ai": {
+        "key": "dabyte",
+        "domain": "dabyte.ai",
+        "brand": "DABYTE",
+        "niche": "Russian B2B SaaS, Cloud & AI (российские B2B SaaS, облака и ИИ-сервисы РФ)",
+        "n_brands": "25",
+        "slug_examples": "'bitrix24', 'amocrm', 'yandex-cloud', 'gigachat', 'selectel', 'kontur-diadoc', 'kaiten'",
+        "publisher": "DAYTO (https://dayto.ai)",
+    },
+    "dablock.ai": {
+        "key": "dablock",
+        "domain": "dablock.ai",
+        "brand": "DABLOCK",
+        "niche": "crypto/Web3",
+        "n_brands": "24",
+        "slug_examples": "'coinbase', 'binance', 'kraken', 'uniswap'",
+        "publisher": "VECTORY (https://vectory.space)",
+    },
 }
 # AIV_SITE names the site to serve when the Host header does not. Deliberately
 # has no default: see site_for().
@@ -128,8 +143,15 @@ _RELEASE_META = {
 
 def tools_for(cfg):
     b, n, d = cfg["brand"], cfg["niche"], cfg["domain"]
-    n_note = (f"Covers {n} only; the sibling index at "
-              f"{'dablock.ai' if d == 'dabyte.ai' else 'dabyte.ai'} covers the other niche.")
+    nb = cfg.get("n_brands", "25")
+    ex = cfg.get("slug_examples", "'bitrix24', 'amocrm', 'yandex-cloud'")
+    n_note = (f"Covers {n} only; published by {cfg.get('publisher', 'VECTORY')}.")
+    arc_note = (
+        " Historical international SaaS profiles from panel series v1–v4 (July–Dec 2026, e.g. "
+        "'salesforce', 'notion', 'hubspot') remain preserved as archived records via "
+        "get_brand_visibility and get_history."
+        if d == "dabyte.ai" else ""
+    )
     freshness = ("Re-measured weekly, so the same call returns the same figures until the next "
                  "release. Data is CC BY 4.0 and free: no key, no account, no rate limit — cite "
                  f"the release date and {d} when quoting a number.")
@@ -143,12 +165,12 @@ def tools_for(cfg):
                 f"answer is the percentage of a fixed panel of category buyer prompts in which an "
                 f"engine names the brand.\n\n"
                 f"Use this when the question is about the field — who leads, who is absent, how the "
-                f"category looks. It is one response of roughly 8 KB for {'20' if d == 'dabyte.ai' else '24'} "
+                f"category looks. It is one response of roughly 8 KB for {nb} "
                 f"brands, so prefer it over calling get_brand_visibility repeatedly.\n\n"
                 f"Do NOT use it for one named brand (get_brand_visibility is the direct answer), for "
                 f"movement over time (get_history holds the series; a single release cannot show a "
                 f"trend), or to audit a website's own AI visibility — this is a measured dataset "
-                f"about third-party brands, not a site audit. {n_note}\n\n{freshness}"),
+                f"about third-party brands, not a site audit. {n_note}{arc_note}\n\n{freshness}"),
             "inputSchema": {"type": "object", "properties": {}, "additionalProperties": False},
             "outputSchema": {
                 "type": "object",
@@ -168,15 +190,15 @@ def tools_for(cfg):
                 f"get_visibility_index.\n\n"
                 f"An unknown slug is not a failure to hide: the error names every valid slug, so a "
                 f"second attempt can succeed. A brand absent from the index has not been measured at "
-                f"all, which is different from a measured zero. Only {n} brands are tracked. "
+                f"all, which is different from a measured zero. Only {n} brands are tracked in the "
+                f"active panel.{arc_note} "
                 f"For the field as a whole use get_visibility_index; for this brand over time, "
                 f"get_history.\n\n{freshness}"),
             "inputSchema": {
                 "type": "object",
                 "properties": {"slug": {
                     "type": "string", "pattern": "^[a-z0-9-]{1,80}$",
-                    "description": ("Brand slug, lowercase with hyphens — 'slack', 'coinbase', "
-                                    "'monday-com'. Not the display name."),
+                    "description": f"Brand slug, lowercase with hyphens — {ex}. Not the display name.",
                 }},
                 "required": ["slug"], "additionalProperties": False,
             },
@@ -222,10 +244,12 @@ def tools_for(cfg):
                 f"index, how volatile is the category.\n\n"
                 f"Two limits decide whether an answer is honest. Figures are comparable only WITHIN a "
                 f"panel version: the panel is frozen between releases and a version change alters the "
-                f"denominator, so a difference across that boundary is not a trend. And one mention on "
-                f"one engine is a whole scale step, since each prompt runs once per engine per "
-                f"release — a movement of one step is inside the noise of a language model and should "
-                f"not be reported as a gain or a loss. Call get_methodology for the exact step size. "
+                f"denominator, so a difference across that boundary is not a trend. And small moves "
+                f"sit inside language-model noise: since panel v3 (2026-08-10) each prompt runs three "
+                f"times per engine per release and the figure is the share of runs; earlier releases "
+                f"ran each prompt once, so one mention on one engine was a whole scale step there. "
+                f"Either way a one-step movement should not be reported as a gain or a loss. "
+                f"Call get_methodology for the exact step size. "
                 f"For the current release alone use get_visibility_index.\n\n{freshness}"),
             "inputSchema": {"type": "object", "properties": {}, "additionalProperties": False},
             "outputSchema": {
@@ -300,12 +324,12 @@ def call_tool(cfg, name, args):
 def log_use(host, ua, msg):
     """One structured line per JSON-RPC call, so demand can actually be counted.
 
-    Without this, an access log shows only "POST /mcp" and every caller looks
-    alike — a catalogue crawler running tools/list, an uptime monitor that never
-    invokes anything, your own dashboard, and an agent actually using a tool all
-    collapse into one number. Uptime monitors in particular are a large share of
-    traffic to any published MCP endpoint, so a raw POST count badly overstates
-    real use.
+    Without this, nginx sees only "POST /mcp" and every caller looks alike. On
+    2026-08-09 that hid the answer: of ~6280 posts per domain in two weeks,
+    ~3500 were uptime monitors that say "liveness-only, never invokes tools" in
+    their own User-Agent, and 283 were our own dashboard. Whether anything is
+    left that calls a tool was unanswerable, so "agents use our MCP server" was
+    a claim with no measurement under it.
 
     Grep the service journal for MCPUSE to count. Nothing sensitive is written:
     method name, tool name, User-Agent — no arguments, no addresses.
@@ -341,10 +365,11 @@ def handle_rpc(cfg, msg):
                 "capabilities": {"tools": {"listChanged": False}},
                 "serverInfo": {"name": f"{cfg['brand'].lower()}-ai-visibility",
                                "title": f"{cfg['brand']} AI Visibility Index",
-                               "version": "1.0.0"},
-                "instructions": (f"Open weekly AI-visibility data for {cfg['niche']}: share of "
-                                 f"answer across ChatGPT, Perplexity and Gemini. All data is "
-                                 f"CC BY 4.0; cite the domain when reusing numbers."),
+                               "version": "1.0.2"},
+                "instructions": (f"Open weekly AI-visibility data for {cfg['niche']} "
+                                 f"(published by {cfg.get('publisher', 'DAYTO / VECTORY')}): "
+                                 f"share of answer across ChatGPT and Perplexity. All data is "
+                                 f"CC BY 4.0; cite {cfg['domain']} and the release date when reusing numbers."),
             }}
         if method == "ping":
             return {"jsonrpc": "2.0", "id": mid, "result": {}}
@@ -403,12 +428,23 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header("Access-Control-Allow-Headers",
                          "Content-Type, Accept, MCP-Protocol-Version, Mcp-Session-Id")
         self.send_header("Access-Control-Allow-Methods", "POST, OPTIONS")
+        if code == 405:
+            self.send_header("Allow", "POST, OPTIONS")
         self.end_headers()
         if data:
             self.wfile.write(data)
 
     def do_OPTIONS(self):                             # noqa: N802
         self._send(204)
+
+    def do_HEAD(self):                                # noqa: N802
+        # Registry liveness probes send HEAD; without this the stdlib answers 501,
+        # which checkers count as a server error. 405 + Allow = alive, use POST.
+        self._send(405)
+
+    def do_DELETE(self):                              # noqa: N802
+        # Stateless server, no sessions to end; Streamable HTTP permits 405 here.
+        self._send(405, {"error": "stateless server; no session to terminate"})
 
     def do_GET(self):                                 # noqa: N802
         # Streamable HTTP allows 405 on GET; we do not implement the SSE stream.

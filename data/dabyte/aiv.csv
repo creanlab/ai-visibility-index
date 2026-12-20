@@ -1,21 +1,26 @@
 rank,brand,domain,visibility_score,visibility_openai,visibility_perplexity,commercial_intent,quadrant,measured_at,method
-1,Salesforce,salesforce.com,34.4,50.0,18.8,85,Visibility gap,2026-12-14,sonar
-2,Notion,notion.so,25.0,31.2,18.8,78,Visibility gap,2026-12-14,sonar
-3,HubSpot,hubspot.com,25.0,31.2,18.8,82,Visibility gap,2026-12-14,sonar
-4,Zapier,zapier.com,25.0,43.8,6.2,72,Visibility gap,2026-12-14,sonar
-5,Slack,slack.com,21.9,37.5,6.2,70,Visibility gap,2026-12-14,sonar
-6,GitHub Copilot,github.com,15.7,18.8,12.5,76,Visibility gap,2026-12-14,sonar
-7,Figma,figma.com,12.5,12.5,12.5,74,Visibility gap,2026-12-14,sonar
-8,Airtable,airtable.com,9.3,12.5,6.2,68,Visibility gap,2026-12-14,sonar
-9,Asana,asana.com,9.3,12.5,6.2,69,Visibility gap,2026-12-14,sonar
-10,Linear,linear.app,9.3,12.5,6.2,63,Low performance,2026-12-14,sonar
-11,Retool,retool.com,9.3,12.5,6.2,62,Low performance,2026-12-14,sonar
-12,Miro,miro.com,9.3,12.5,6.2,67,Visibility gap,2026-12-14,sonar
-13,Intercom,intercom.com,9.3,12.5,6.2,70,Visibility gap,2026-12-14,sonar
-14,Monday.com,monday.com,6.2,6.2,6.2,71,Visibility gap,2026-12-14,sonar
-15,ClickUp,clickup.com,6.2,6.2,6.2,66,Visibility gap,2026-12-14,sonar
-16,Jasper,jasper.ai,6.2,6.2,6.2,61,Low performance,2026-12-14,sonar
-17,Amplitude,amplitude.com,6.2,6.2,6.2,60,Low performance,2026-12-14,sonar
-18,Otter.ai,otter.ai,6.2,6.2,6.2,52,Low performance,2026-12-14,sonar
-19,Webflow,webflow.com,3.1,6.2,0.0,64,Low performance,2026-12-14,sonar
-20,Copy.ai,copy.ai,0.0,0.0,0.0,55,Low performance,2026-12-14,sonar
+1,Битрикс24,bitrix24.ru,46.9,62.5,31.2,90,Leaders,2026-12-19,sonar
+2,Яндекс 360,360.yandex.ru,40.6,37.5,43.8,84,Leaders,2026-12-19,sonar
+3,VK WorkSpace,biz.mail.ru,34.4,43.8,25.0,79,Leaders,2026-12-19,sonar
+4,amoCRM,amocrm.ru,18.7,31.2,6.2,88,Contenders,2026-12-19,sonar
+5,Yandex Cloud,yandex.cloud,15.7,18.8,12.5,87,Contenders,2026-12-19,sonar
+6,YandexGPT,yandex.cloud,12.5,12.5,12.5,83,Contenders,2026-12-19,sonar
+7,GigaChat,giga.chat,12.5,12.5,12.5,82,Contenders,2026-12-19,sonar
+8,Cloud.ru,cloud.ru,12.5,12.5,12.5,81,Contenders,2026-12-19,sonar
+9,Tilda,tilda.cc,12.5,18.8,6.2,82,Contenders,2026-12-19,sonar
+10,СБИС,saby.ru,9.3,6.2,12.5,84,Narrow reach (visibility gap),2026-12-19,sonar
+11,Kaiten,kaiten.ru,9.3,6.2,12.5,77,Narrow reach (visibility gap),2026-12-19,sonar
+12,Jivo,jivo.ru,9.3,6.2,12.5,77,Narrow reach (visibility gap),2026-12-19,sonar
+13,Selectel,selectel.ru,6.2,6.2,6.2,84,Narrow reach (visibility gap),2026-12-19,sonar
+14,Контур.Диадок,diadoc.ru,6.2,6.2,6.2,85,Narrow reach (visibility gap),2026-12-19,sonar
+15,Пачка,pachca.com,6.2,6.2,6.2,74,Narrow reach (visibility gap),2026-12-19,sonar
+16,Яндекс Трекер,yandex.ru,6.2,6.2,6.2,76,Narrow reach (visibility gap),2026-12-19,sonar
+17,Mindbox,mindbox.ru,6.2,6.2,6.2,81,Narrow reach (visibility gap),2026-12-19,sonar
+18,UseDesk,usedesk.ru,6.2,6.2,6.2,75,Narrow reach (visibility gap),2026-12-19,sonar
+19,Carrot quest,carrotquest.io,6.2,6.2,6.2,73,Narrow reach (visibility gap),2026-12-19,sonar
+20,Хантфлоу,huntflow.ru,6.2,6.2,6.2,76,Narrow reach (visibility gap),2026-12-19,sonar
+21,Albato,albato.ru,6.2,6.2,6.2,71,Narrow reach (visibility gap),2026-12-19,sonar
+22,Контур.Толк,kontur.ru,3.1,0.0,6.2,78,Visibility gap,2026-12-19,sonar
+23,WEEEK,weeek.net,3.1,6.2,0.0,73,Visibility gap,2026-12-19,sonar
+24,TEAMLY,teamly.ru,3.1,0.0,6.2,72,Visibility gap,2026-12-19,sonar
+25,Holst,holst.so,3.1,0.0,6.2,70,Visibility gap,2026-12-19,sonar

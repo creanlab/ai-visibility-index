@@ -22,7 +22,8 @@
     "2026-11-23",
     "2026-11-30",
     "2026-12-07",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-19"
   ],
   "panel_versions": {
     "2026-07-23": 1,
@@ -45,689 +46,160 @@
     "2026-11-23": 4,
     "2026-11-30": 4,
     "2026-12-07": 4,
-    "2026-12-14": 4
+    "2026-12-14": 4,
+    "2026-12-19": 5
   },
-  "note": "Full published history of share-of-answer per brand. Each measurement is also available verbatim at /archive/<date>.json. Values are the percentage of the fixed prompt panel in which an engine named the brand. `series` is the comparable run of the current panel version only; `series_full` carries every published point with its panel_version — do not chart across version breaks.",
+  "note": "Full published history of share-of-answer per brand. `series` is the comparable run of the current panel version only; `series_full` carries every published point with its panel_version.",
   "license": "CC-BY-4.0",
   "series": {
-    "Airtable": [
+    "Albato": [
       {
-        "measured_at": "2026-10-26",
+        "measured_at": "2026-12-19",
         "visibility_score": 6.2
-      },
+      }
+    ],
+    "Carrot quest": [
       {
-        "measured_at": "2026-11-02",
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2
+      }
+    ],
+    "Cloud.ru": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 12.5
+      }
+    ],
+    "GigaChat": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 12.5
+      }
+    ],
+    "Holst": [
+      {
+        "measured_at": "2026-12-19",
         "visibility_score": 3.1
-      },
+      }
+    ],
+    "Jivo": [
       {
-        "measured_at": "2026-11-09",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 15.7
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 9.4
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-12-14",
+        "measured_at": "2026-12-19",
         "visibility_score": 9.3
       }
     ],
-    "Amplitude": [
+    "Kaiten": [
       {
-        "measured_at": "2026-10-26",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-12-14",
-        "visibility_score": 6.2
-      }
-    ],
-    "Asana": [
-      {
-        "measured_at": "2026-10-26",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 15.6
-      },
-      {
-        "measured_at": "2026-12-14",
+        "measured_at": "2026-12-19",
         "visibility_score": 9.3
       }
     ],
-    "ClickUp": [
+    "Mindbox": [
       {
-        "measured_at": "2026-10-26",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 15.6
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-12-14",
+        "measured_at": "2026-12-19",
         "visibility_score": 6.2
       }
     ],
-    "Copy.ai": [
+    "Selectel": [
       {
-        "measured_at": "2026-10-26",
-        "visibility_score": 0.0
-      },
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2
+      }
+    ],
+    "TEAMLY": [
       {
-        "measured_at": "2026-11-02",
-        "visibility_score": 0.0
-      },
-      {
-        "measured_at": "2026-11-09",
+        "measured_at": "2026-12-19",
         "visibility_score": 3.1
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 3.1
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 0.0
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 0.0
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 0.0
-      },
-      {
-        "measured_at": "2026-12-14",
-        "visibility_score": 0.0
       }
     ],
-    "Figma": [
+    "Tilda": [
       {
-        "measured_at": "2026-10-26",
-        "visibility_score": 15.7
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 15.7
-      },
-      {
-        "measured_at": "2026-12-14",
+        "measured_at": "2026-12-19",
         "visibility_score": 12.5
       }
     ],
-    "GitHub Copilot": [
+    "UseDesk": [
       {
-        "measured_at": "2026-10-26",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 15.7
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 15.7
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 15.7
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 15.7
-      },
-      {
-        "measured_at": "2026-12-14",
-        "visibility_score": 15.7
-      }
-    ],
-    "HubSpot": [
-      {
-        "measured_at": "2026-10-26",
-        "visibility_score": 25.0
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 25.0
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 18.8
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 21.9
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 21.9
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 21.9
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 21.9
-      },
-      {
-        "measured_at": "2026-12-14",
-        "visibility_score": 25.0
-      }
-    ],
-    "Intercom": [
-      {
-        "measured_at": "2026-10-26",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-12-14",
-        "visibility_score": 9.3
-      }
-    ],
-    "Jasper": [
-      {
-        "measured_at": "2026-10-26",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-12-14",
+        "measured_at": "2026-12-19",
         "visibility_score": 6.2
       }
     ],
-    "Linear": [
+    "VK WorkSpace": [
       {
-        "measured_at": "2026-10-26",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-12-14",
-        "visibility_score": 9.3
-      }
-    ],
-    "Miro": [
-      {
-        "measured_at": "2026-10-26",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 12.5
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-12-14",
-        "visibility_score": 9.3
-      }
-    ],
-    "Monday.com": [
-      {
-        "measured_at": "2026-10-26",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-12-14",
-        "visibility_score": 6.2
-      }
-    ],
-    "Notion": [
-      {
-        "measured_at": "2026-10-26",
-        "visibility_score": 31.2
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 25.0
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 31.2
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 31.2
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 37.5
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 28.1
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 31.3
-      },
-      {
-        "measured_at": "2026-12-14",
-        "visibility_score": 25.0
-      }
-    ],
-    "Otter.ai": [
-      {
-        "measured_at": "2026-10-26",
-        "visibility_score": 3.1
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 3.1
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 6.2
-      },
-      {
-        "measured_at": "2026-12-14",
-        "visibility_score": 6.2
-      }
-    ],
-    "Retool": [
-      {
-        "measured_at": "2026-10-26",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 9.3
-      },
-      {
-        "measured_at": "2026-12-14",
-        "visibility_score": 9.3
-      }
-    ],
-    "Salesforce": [
-      {
-        "measured_at": "2026-10-26",
-        "visibility_score": 31.3
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 25.0
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 31.3
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 28.1
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 28.1
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 34.4
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 31.2
-      },
-      {
-        "measured_at": "2026-12-14",
+        "measured_at": "2026-12-19",
         "visibility_score": 34.4
       }
     ],
-    "Slack": [
+    "WEEEK": [
       {
-        "measured_at": "2026-10-26",
-        "visibility_score": 34.4
-      },
-      {
-        "measured_at": "2026-11-02",
-        "visibility_score": 31.2
-      },
-      {
-        "measured_at": "2026-11-09",
-        "visibility_score": 25.0
-      },
-      {
-        "measured_at": "2026-11-16",
-        "visibility_score": 25.0
-      },
-      {
-        "measured_at": "2026-11-23",
-        "visibility_score": 21.9
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 21.9
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 28.1
-      },
-      {
-        "measured_at": "2026-12-14",
-        "visibility_score": 21.9
+        "measured_at": "2026-12-19",
+        "visibility_score": 3.1
       }
     ],
-    "Webflow": [
+    "Yandex Cloud": [
       {
-        "measured_at": "2026-10-26",
-        "visibility_score": 3.1
-      },
+        "measured_at": "2026-12-19",
+        "visibility_score": 15.7
+      }
+    ],
+    "YandexGPT": [
       {
-        "measured_at": "2026-11-02",
-        "visibility_score": 3.1
-      },
+        "measured_at": "2026-12-19",
+        "visibility_score": 12.5
+      }
+    ],
+    "amoCRM": [
       {
-        "measured_at": "2026-11-09",
-        "visibility_score": 3.1
-      },
+        "measured_at": "2026-12-19",
+        "visibility_score": 18.7
+      }
+    ],
+    "Битрикс24": [
       {
-        "measured_at": "2026-11-16",
-        "visibility_score": 3.1
-      },
+        "measured_at": "2026-12-19",
+        "visibility_score": 46.9
+      }
+    ],
+    "Контур.Диадок": [
       {
-        "measured_at": "2026-11-23",
-        "visibility_score": 3.1
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 3.1
-      },
-      {
-        "measured_at": "2026-12-07",
+        "measured_at": "2026-12-19",
         "visibility_score": 6.2
-      },
+      }
+    ],
+    "Контур.Толк": [
       {
-        "measured_at": "2026-12-14",
+        "measured_at": "2026-12-19",
         "visibility_score": 3.1
       }
     ],
-    "Zapier": [
+    "Пачка": [
       {
-        "measured_at": "2026-10-26",
-        "visibility_score": 18.7
-      },
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2
+      }
+    ],
+    "СБИС": [
       {
-        "measured_at": "2026-11-02",
-        "visibility_score": 21.9
-      },
+        "measured_at": "2026-12-19",
+        "visibility_score": 9.3
+      }
+    ],
+    "Хантфлоу": [
       {
-        "measured_at": "2026-11-09",
-        "visibility_score": 18.7
-      },
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2
+      }
+    ],
+    "Яндекс 360": [
       {
-        "measured_at": "2026-11-16",
-        "visibility_score": 21.9
-      },
+        "measured_at": "2026-12-19",
+        "visibility_score": 40.6
+      }
+    ],
+    "Яндекс Трекер": [
       {
-        "measured_at": "2026-11-23",
-        "visibility_score": 15.6
-      },
-      {
-        "measured_at": "2026-11-30",
-        "visibility_score": 18.7
-      },
-      {
-        "measured_at": "2026-12-07",
-        "visibility_score": 21.9
-      },
-      {
-        "measured_at": "2026-12-14",
-        "visibility_score": 25.0
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2
       }
     ]
   },
@@ -839,6 +311,13 @@
         "panel_version": 4
       }
     ],
+    "Albato": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2,
+        "panel_version": 5
+      }
+    ],
     "Amplitude": [
       {
         "measured_at": "2026-07-23",
@@ -1053,6 +532,13 @@
         "panel_version": 4
       }
     ],
+    "Carrot quest": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2,
+        "panel_version": 5
+      }
+    ],
     "ClickUp": [
       {
         "measured_at": "2026-07-23",
@@ -1158,6 +644,13 @@
         "measured_at": "2026-12-14",
         "visibility_score": 6.2,
         "panel_version": 4
+      }
+    ],
+    "Cloud.ru": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 12.5,
+        "panel_version": 5
       }
     ],
     "Copy.ai": [
@@ -1374,6 +867,13 @@
         "panel_version": 4
       }
     ],
+    "GigaChat": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 12.5,
+        "panel_version": 5
+      }
+    ],
     "GitHub Copilot": [
       {
         "measured_at": "2026-07-23",
@@ -1479,6 +979,13 @@
         "measured_at": "2026-12-14",
         "visibility_score": 15.7,
         "panel_version": 4
+      }
+    ],
+    "Holst": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 3.1,
+        "panel_version": 5
       }
     ],
     "HubSpot": [
@@ -1802,6 +1309,20 @@
         "panel_version": 4
       }
     ],
+    "Jivo": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 9.3,
+        "panel_version": 5
+      }
+    ],
+    "Kaiten": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 9.3,
+        "panel_version": 5
+      }
+    ],
     "Linear": [
       {
         "measured_at": "2026-07-23",
@@ -1907,6 +1428,13 @@
         "measured_at": "2026-12-14",
         "visibility_score": 9.3,
         "panel_version": 4
+      }
+    ],
+    "Mindbox": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2,
+        "panel_version": 5
       }
     ],
     "Miro": [
@@ -2551,6 +2079,13 @@
         "panel_version": 4
       }
     ],
+    "Selectel": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2,
+        "panel_version": 5
+      }
+    ],
     "Slack": [
       {
         "measured_at": "2026-07-23",
@@ -2656,6 +2191,41 @@
         "measured_at": "2026-12-14",
         "visibility_score": 21.9,
         "panel_version": 4
+      }
+    ],
+    "TEAMLY": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 3.1,
+        "panel_version": 5
+      }
+    ],
+    "Tilda": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 12.5,
+        "panel_version": 5
+      }
+    ],
+    "UseDesk": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2,
+        "panel_version": 5
+      }
+    ],
+    "VK WorkSpace": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 34.4,
+        "panel_version": 5
+      }
+    ],
+    "WEEEK": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 3.1,
+        "panel_version": 5
       }
     ],
     "Webflow": [
@@ -2765,6 +2335,20 @@
         "panel_version": 4
       }
     ],
+    "Yandex Cloud": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 15.7,
+        "panel_version": 5
+      }
+    ],
+    "YandexGPT": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 12.5,
+        "panel_version": 5
+      }
+    ],
     "Zapier": [
       {
         "measured_at": "2026-07-23",
@@ -2870,6 +2454,69 @@
         "measured_at": "2026-12-14",
         "visibility_score": 25.0,
         "panel_version": 4
+      }
+    ],
+    "amoCRM": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 18.7,
+        "panel_version": 5
+      }
+    ],
+    "Битрикс24": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 46.9,
+        "panel_version": 5
+      }
+    ],
+    "Контур.Диадок": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2,
+        "panel_version": 5
+      }
+    ],
+    "Контур.Толк": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 3.1,
+        "panel_version": 5
+      }
+    ],
+    "Пачка": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2,
+        "panel_version": 5
+      }
+    ],
+    "СБИС": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 9.3,
+        "panel_version": 5
+      }
+    ],
+    "Хантфлоу": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2,
+        "panel_version": 5
+      }
+    ],
+    "Яндекс 360": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 40.6,
+        "panel_version": 5
+      }
+    ],
+    "Яндекс Трекер": [
+      {
+        "measured_at": "2026-12-19",
+        "visibility_score": 6.2,
+        "panel_version": 5
       }
     ]
   }

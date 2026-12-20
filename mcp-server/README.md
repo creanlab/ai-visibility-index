@@ -1,30 +1,27 @@
-# MCP server — AI Visibility Index
+# MCP Server — AI Visibility Index (`v1.0.2`)
 
-The Model Context Protocol server behind [dabyte.ai](https://dabyte.ai/) and
-[dablock.ai](https://dablock.ai/). It exposes the weekly AI-visibility
-measurements to any MCP client — Claude, ChatGPT, Cursor and others.
+The Model Context Protocol server behind [dabyte.ai](https://dabyte.ai/) and [dablock.ai](https://dablock.ai/), exposing weekly measured brand share-of-answer benchmarks to any MCP client (Claude, ChatGPT, Cursor, VS Code, Windsurf, Cline).
 
-**Live endpoints** (streamable HTTP, JSON-RPC 2.0, no auth, no API key):
+**Live remote endpoints** (Streamable HTTP, JSON-RPC 2.0, anonymous, no API key):
 
 ```
-https://dabyte.ai/mcp     SaaS & AI tools — 20 brands
-https://dablock.ai/mcp    Crypto & Web3 — 24 brands
+https://dabyte.ai/mcp     Russian B2B SaaS, Cloud & AI — 25 brands (published by DAYTO, dayto.ai)
+https://dablock.ai/mcp    Global Crypto & Web3 — 24 brands (published by VECTORY, vectory.space)
 ```
 
-Listed in the [official MCP registry](https://registry.modelcontextprotocol.io)
-as `ai.dabyte/visibility-index` and `ai.dablock/visibility-index`.
+Listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io) as `ai.dabyte/visibility-index` and `ai.dablock/visibility-index` (`v1.0.2`).
 
-## Tools
+## Tools (5 read-only tools)
 
 | Tool | Returns |
 |---|---|
-| `get_visibility_index` | Every tracked brand: rank, share of answer overall and per engine, commercial intent, quadrant |
-| `get_brand_visibility` | One brand by slug: per-engine share, rank, quadrant, prompts named in |
-| `list_tracked_brands` | All tracked brands with their slugs |
-| `get_history` | Share of answer per brand at every published weekly measurement |
-| `get_methodology` | Prompt panel, engines, scoring rules, measurement resolution, editorial firewall |
+| `get_visibility_index` | Full current release: every tracked brand, rank, overall & per-engine share of answer, commercial intent, quadrant |
+| `get_brand_visibility` | Detailed card for one brand by `slug`: per-engine share, rank, quadrant, prompt hits |
+| `list_tracked_brands` | Authoritative list of tracked brands and slugs for the active panel |
+| `get_history` | Full weekly time series per brand with `panel_version` annotations |
+| `get_methodology` | Frozen 16-prompt panel, engine weights, scoring rules, and editorial firewall |
 
-## Try it
+## Quick Test
 
 ```bash
 curl -X POST https://dabyte.ai/mcp \
@@ -39,28 +36,7 @@ curl -X POST https://dablock.ai/mcp \
        "params":{"name":"get_brand_visibility","arguments":{"slug":"coinbase"}}}'
 ```
 
-## How it works
+## Architecture & Licence
 
-One process serves both sites; the site is selected by the `Host` header. Every
-tool reads the same JSON files the websites publish, straight from disk at call
-time — so the server can never drift from what a human reader sees, and a new
-weekly measurement needs no redeploy.
-
-Stateless by design: streamable HTTP permits a server with no session id, and
-initialization is not required before `tools/list`.
-
-- `server.py` — the whole server, Python standard library only, no dependencies
-- `mcp-aiv.service` — systemd unit (unprivileged user, read-only filesystem)
-
-Reverse proxy: point `/mcp` at `127.0.0.1:8090`, pass the `Host` header through.
-
-## Data licence
-
-All measurements are CC BY 4.0. Reuse them anywhere, commercially included —
-attribution is the only condition. Every past measurement stays at a permanent
-URL ([dabyte archive](https://dabyte.ai/archive/),
-[dablock archive](https://dablock.ai/archive/)), so any figure this server
-returns can be verified against the record it came from.
-
-Placement in the index cannot be bought. Every record carries an `is_client`
-flag so that claim is checkable rather than rhetorical.
+- `server.py` — single-file Python standard-library server (`ThreadingHTTPServer`), zero external dependencies, `readOnlyHint: true`, structured `outputSchema` on every tool.
+- All dataset measurements are **CC BY 4.0**; server source code is **MIT**. Placement in the index cannot be bought.
