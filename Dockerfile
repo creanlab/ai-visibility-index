@@ -26,4 +26,4 @@ RUN useradd --system --no-create-home mcp-aiv
 USER mcp-aiv
 
 EXPOSE 8090
-CMD ["python", "server.py"]
+CMD ["python", "server.py", "--auto"]

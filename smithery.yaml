@@ -1,0 +1,18 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      site:
+        type: string
+        enum:
+          - dabyte.ai
+          - dablock.ai
+        default: dabyte.ai
+        description: Which AI Visibility Index desk to query (dabyte.ai for Russian B2B SaaS, Cloud & AI; dablock.ai for global Crypto & Web3).
+  commandFunction: |-
+    (config) => ({
+      command: 'python',
+      args: ['mcp-server/server.py', '--stdio'],
+      env: { AIV_SITE: (config && config.site) ? config.site : 'dabyte.ai' }
+    })

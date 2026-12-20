@@ -22,6 +22,9 @@ import json
 import os
 import pathlib
 import re
+import select
+import sys
+import threading
 import urllib.error
 import urllib.request
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
@@ -321,7 +324,7 @@ def call_tool(cfg, name, args):
     raise LookupError(name)
 
 
-def log_use(host, ua, msg):
+def log_use(host, ua, msg, stream=None):
     """One structured line per JSON-RPC call, so demand can actually be counted.
 
     Without this, nginx sees only "POST /mcp" and every caller looks alike. On
@@ -334,6 +337,7 @@ def log_use(host, ua, msg):
     Grep the service journal for MCPUSE to count. Nothing sensitive is written:
     method name, tool name, User-Agent — no arguments, no addresses.
     """
+    out = stream or sys.stdout
     for m in (msg if isinstance(msg, list) else [msg]):
         if not isinstance(m, dict):
             continue
@@ -342,7 +346,7 @@ def log_use(host, ua, msg):
         # flush: systemd captures stdout through a pipe, so Python block-buffers
         # it and a low-traffic day would sit in the buffer for hours.
         print(f"MCPUSE host={host} method={method} tool={tool} ua={str(ua or '-')[:120]!r}",
-              flush=True)
+              file=out, flush=True)
 
 
 def handle_rpc(cfg, msg):
@@ -464,7 +468,8 @@ class Handler(BaseHTTPRequestHandler):
             self._send(400, {"jsonrpc": "2.0", "id": None,
                              "error": {"code": -32700, "message": "parse error"}})
             return
-        log_use(self.headers.get("Host", "?"), self.headers.get("User-Agent"), msg)
+        log_use(self.headers.get("Host", "?"), self.headers.get("User-Agent"), msg,
+                stream=getattr(self, "log_stream", sys.stdout))
         if isinstance(msg, list):                     # batch: answer every request at once
             replies = [r for r in (handle_rpc(cfg, m) for m in msg) if r is not None]
             self._send(200, replies) if replies else self._send(202)
@@ -473,15 +478,94 @@ class Handler(BaseHTTPRequestHandler):
         self._send(200, reply) if reply is not None else self._send(202)
 
     def log_message(self, fmt, *args):                # logs go to the service journal
-        print(f"{self.headers.get('Host', '?')} {fmt % args}")
+        print(f"{self.headers.get('Host', '?')} {fmt % args}", file=getattr(self, "log_stream", sys.stdout), flush=True)
+
+
+def serve_stdio(cfg, initial_bytes=b""):
+    """Serve MCP JSON-RPC 2.0 over newline-delimited stdin/stdout.
+
+    Used by local MCP clients (Claude Desktop, Cursor, Windsurf) and container
+    inspectors (Glama, Smithery) that launch the container with `docker run -i`.
+    All operational logging goes to stderr so stdout remains pure JSON-RPC.
+    """
+    buf = initial_bytes
+    stdout_bin = sys.stdout.buffer
+    while True:
+        while b"\n" in buf:
+            raw_line, buf = buf.split(b"\n", 1)
+            line = raw_line.strip()
+            if not line:
+                continue
+            try:
+                msg = json.loads(line.decode("utf-8"))
+            except (UnicodeDecodeError, ValueError):
+                err = {"jsonrpc": "2.0", "id": None,
+                       "error": {"code": -32700, "message": "parse error"}}
+                stdout_bin.write((json.dumps(err, ensure_ascii=False) + "\n").encode("utf-8"))
+                stdout_bin.flush()
+                continue
+            log_use(cfg["domain"], "mcp-stdio", msg, stream=sys.stderr)
+            if isinstance(msg, list):
+                replies = [r for r in (handle_rpc(cfg, m) for m in msg) if r is not None]
+                if replies:
+                    stdout_bin.write((json.dumps(replies, ensure_ascii=False) + "\n").encode("utf-8"))
+                    stdout_bin.flush()
+            else:
+                reply = handle_rpc(cfg, msg)
+                if reply is not None:
+                    stdout_bin.write((json.dumps(reply, ensure_ascii=False) + "\n").encode("utf-8"))
+                    stdout_bin.flush()
+        chunk = os.read(0, 65536)
+        if not chunk:
+            break
+        buf += chunk
+
+
+def _stdio_cfg():
+    site_name = os.getenv("AIV_SITE") or "dabyte.ai"
+    if site_name not in SITES:
+        raise SystemExit(f"AIV_SITE must be one of {sorted(SITES)}, got {site_name!r}")
+    return SITES[site_name]
 
 
 if __name__ == "__main__":
     if os.getenv("AIV_SITE") and os.getenv("AIV_SITE") not in SITES:
         raise SystemExit(f"AIV_SITE must be one of {sorted(SITES)}, got {os.getenv('AIV_SITE')!r}")
+
+    args = set(sys.argv[1:])
+    transport = os.getenv("AIV_TRANSPORT", "").strip().lower()
+
+    if "--stdio" in args or transport == "stdio":
+        serve_stdio(_stdio_cfg())
+        raise SystemExit(0)
+
+    host = os.getenv("AIV_BIND", "127.0.0.1")
+    port = int(os.getenv("PORT") or os.getenv("AIV_PORT", "8090"))
+
+    if "--auto" in args and transport != "http" and not sys.stdin.isatty():
+        # In Docker: without `-i`, stdin is /dev/null (immediately readable with b"").
+        # With `-i` (Glama/Smithery/Claude stdio inspectors), stdin is an open pipe.
+        initial = b""
+        stdin_closed = False
+        try:
+            rlist, _, _ = select.select([0], [], [], 0.05)
+            if rlist:
+                initial = os.read(0, 65536)
+                if not initial:
+                    stdin_closed = True
+        except OSError:
+            stdin_closed = True
+
+        if not stdin_closed:
+            Handler.log_stream = sys.stderr
+            srv = ThreadingHTTPServer((host, port), Handler)
+            print(f"aiv-mcp listening on {host}:{port} + stdio, site root {SITE_ROOT}",
+                  file=sys.stderr, flush=True)
+            threading.Thread(target=srv.serve_forever, daemon=True).start()
+            serve_stdio(_stdio_cfg(), initial_bytes=initial)
+            raise SystemExit(0)
+
     # Binds to localhost by default because the canonical instance sits behind a
     # reverse proxy that terminates TLS. A container needs 0.0.0.0 to be reachable.
-    host = os.getenv("AIV_BIND", "127.0.0.1")
-    port = int(os.getenv("AIV_PORT", "8090"))
-    print(f"aiv-mcp listening on {host}:{port}, site root {SITE_ROOT}")
+    print(f"aiv-mcp listening on {host}:{port}, site root {SITE_ROOT}", flush=True)
     ThreadingHTTPServer((host, port), Handler).serve_forever()
